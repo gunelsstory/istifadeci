@@ -2200,23 +2200,15 @@ button { cursor: pointer; }
 
 
     if (snap.size > 2) {
-
       toggleWrap.style.display = 'flex';
-
-      grid.classList.add('collapsed');
-
-      portfolioExpanded = false;
-
-      toggleBtn.classList.remove('open');
-
-      toggleText.textContent = 'Hamısını göstər';
-
+      grid.classList.toggle('collapsed', !portfolioExpanded);
+      toggleBtn.classList.toggle('open', portfolioExpanded);
+      toggleText.textContent = portfolioExpanded ? 'Daha az göstər' : 'Hamısını göstər';
     } else {
-
       toggleWrap.style.display = 'none';
-
       grid.classList.remove('collapsed');
-
+      toggleBtn.classList.remove('open');
+      portfolioExpanded = false;
     }
 
   }, err => {
