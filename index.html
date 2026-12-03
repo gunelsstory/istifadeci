@@ -1,2558 +1,1645 @@
 <!DOCTYPE html>
-
 <html lang="az">
 
 <head>
-
-<meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-
-<title>Gunel’s Story — Günəş kimi parlayan uşaqlar</title>
-
-<meta name="description" content="Uşağınız üçün sevgi ilə hazırlanmış fərdi hekayələr və xüsusi hədiyyələr.">
-
-<link rel="icon" type="image/png" href="image/favicon.png">
-
-<link rel="apple-touch-icon" href="image/favicon.png">
-
-
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-
-
-<style>
-
-:root {
-
-  --ink: #29243d;
-
-  --muted: #77738d;
-
-  --purple: #6a59d7;
-
-  --purple2: #4f40bd;
-
-  --lilac: #f0edff;
-
-  --pink: #fff0f4;
-
-  --cream: #fffaf1;
-
-  --line: #eeeaf6;
-
-  --white: #fff;
-
-  --green: #1c8066;
-
-  --shadow: 0 18px 55px #34226b0d;
-
-  --radius: 24px;
-
-}
-
-{ box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 92px; }
-
-body { color: var(--ink); background: #fff; font: 15px/1.65 'DM Sans', sans-serif; }
-
-h1,h2,h3 { font-family: Manrope, sans-serif; line-height: 1.15; letter-spacing: -.045em; }
-
-a { color: inherit; text-decoration: none; }
-
-button,input,select,textarea { font: inherit; }
-
-button { cursor: pointer; }
-
-.container { width: min(1160px, calc(100% - 40px)); margin: auto; }
-
-
-
-.top-note { background: #2f2850; color: #fff; text-align: center; font-size: 12px; padding: 8px 15px; letter-spacing: .03em; }
-
-.header { position: sticky; top: 0; z-index: 30; background: #ffffffed; backdrop-filter: blur(14px); border-bottom: 1px solid #f1edf7; }
-
-.nav { height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-
-.brand { display: flex; align-items: center; gap: 11px; font: 800 17px Manrope, sans-serif; white-space: nowrap; }
-
-.brand-logo { width: 42px; height: 42px; border-radius: 12px; object-fit: contain; display: block; flex-shrink: 0; }
-
-.brand small { display: block; font: 700 9px 'DM Sans'; letter-spacing: 2px; color: #9690b1; margin-top: 1px; }
-
-.navlinks { display: flex; align-items: center; gap: 22px; color: #67617f; font-size: 13px; font-weight: 700; }
-
-.navlinks a:hover, .navlinks a.active { color: var(--purple); }
-
-.btn { border: 0; border-radius: 14px; min-height: 46px; padding: 0 20px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; background: var(--purple); color: white; font-weight: 800; font-size: 13px; box-shadow: 0 8px 20px #6a59d729; transition: .2s; }
-
-.btn:hover { transform: translateY(-2px); background: var(--purple2); }
-
-.btn.light { background: white; color: var(--purple); border: 1px solid #e8e2ff; box-shadow: none; }
-
-.btn.outline { background: transparent; color: var(--purple); border: 1px solid #ded7ff; box-shadow: none; }
-
-.menu-toggle { display: none; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 10px; color: var(--ink); }
-
-
-
-.hero { padding: 76px 0 68px; background: radial-gradient(ellipse at 80% 25%,#f7dfe9 0,transparent 32%), radial-gradient(ellipse at 18% 18%,#eae5ff 0,transparent 38%), linear-gradient(130deg,#fbf9ff,#fffaf7); }
-
-.hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 50px; }
-
-.eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--purple); background: #fff; border: 1px solid #eee8ff; padding: 8px 13px; border-radius: 99px; font-size: 11px; font-weight: 800; letter-spacing: .07em; }
-
-.eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: #e9a0bd; }
-
-.hero h1 { font-size: clamp(42px,5.5vw,68px); margin: 21px 0 18px; max-width: 640px; }
-
-.hero h1 span { color: var(--purple); font-style: italic; }
-
-.hero p { max-width: 510px; color: var(--muted); font-size: 16px; line-height: 1.8; margin-bottom: 26px; }
-
-.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
-
-.trust { display: flex; align-items: center; gap: 12px; margin-top: 28px; color: #88829d; font-size: 12px; }
-
-.avatars { display: flex; }
-
-.avatars span { width: 28px; height: 28px; border: 2px solid white; border-radius: 50%; display: grid; place-items: center; margin-left: -6px; background: #e8e2ff; }
-
-.avatars span:first-child { margin-left: 0; background: #ffe4ed; }
-
-.avatars span svg { width: 14px; height: 14px; color: var(--purple); stroke: currentColor; fill: none; }
-
-
-
-.hero-visual { min-height: 390px; position: relative; display: grid; place-items: center; }
-
-.hero-orbit { position: absolute; width: 340px; height: 340px; border: 1px solid #d9d0fb; border-radius: 50%; transform: rotate(-20deg); }
-
-.hero-orbit:after { content: ''; position: absolute; inset: 25px; border: 1px dashed #dfd8f6; border-radius: 50%; }
-
-
-
-.storybook { position: relative; z-index: 2; }
-
-.hero-book-img { width: 255px; height: auto; max-height: 320px; object-fit: contain; border-radius: 12px; transform: rotate(-5deg); filter: drop-shadow(0 22px 22px #4b3b8630); display: block; }
-
-
-
-.floating { position: absolute; background: #fff; border: 1px solid #f0eaf9; box-shadow: var(--shadow); border-radius: 18px; padding: 12px 15px; font-size: 12px; font-weight: 800; z-index: 3; display: inline-flex; align-items: center; gap: 7px; }
-
-.floating.one { left: 0; top: 64px; transform: rotate(-5deg); }
-
-.floating.two { right: 0; bottom: 62px; transform: rotate(4deg); }
-
-.float-icon { width: 18px; height: 18px; color: var(--purple); flex-shrink: 0; stroke: currentColor; fill: none; }
-
-.spark { position: absolute; color: #8b79e8; font-size: 27px; z-index: 3; }
-
-.spark.s1 { top: 35px; right: 70px; }
-
-.spark.s2 { bottom: 32px; left: 48px; font-size: 20px; }
-
-
-
-.section { padding: 82px 0; }
-
-.section.soft { background: #fcfaff; }
-
-.section-head { text-align: center; max-width: 650px; margin: 0 auto 38px; }
-
-.section-head .eyebrow { margin-bottom: 14px; }
-
-.section-head h2 { font-size: clamp(30px,4vw,44px); margin-bottom: 13px; }
-
-.section-head p { color: var(--muted); margin-bottom: 0; }
-
-
-
-.features { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
-
-.feature { padding: 28px; border: 1px solid var(--line); border-radius: 22px; background: white; box-shadow: var(--shadow); }
-
-.feature-icon { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 17px; background: var(--lilac); margin-bottom: 20px; color: var(--purple); }
-
-.feature-icon svg { width: 24px; height: 24px; stroke: currentColor; fill: none; }
-
-.feature:nth-child(2) .feature-icon { background: var(--pink); }
-
-.feature:nth-child(3) .feature-icon { background: var(--cream); }
-
-.feature h3 { font-size: 18px; margin-bottom: 10px; }
-
-.feature p { color: var(--muted); font-size: 13px; margin: 0; }
-
-
-
-/* ===== QİYMƏT KARTLARI — PREMIUM ===== */
-
-.price-grid {
-
-  display: grid;
-
-  grid-template-columns: repeat(2, 1fr);
-
-  gap: 22px;
-
-  align-items: stretch;
-
-  max-width: 860px;
-
-  margin: 0 auto;
-
-}
-
-.price-card {
-
-  background: #fff;
-
-  border: 1px solid var(--line);
-
-  border-radius: 24px;
-
-  padding: 28px 28px 32px;
-
-  position: relative;
-
-  box-shadow: var(--shadow);
-
-  display: flex;
-
-  flex-direction: column;
-
-  overflow: hidden;
-
-  transition: transform .25s, box-shadow .25s, border-color .25s;
-
-}
-
-.price-card:hover {
-
-  transform: translateY(-4px);
-
-  box-shadow: 0 22px 50px rgba(52, 34, 107, 0.12);
-
-}
-
-.price-card.featured {
-
-  border: 1.5px solid #a89df1;
-
-  box-shadow: 0 18px 45px #6a59d71c;
-
-}
-
-
-
-.price-icon {
-
-  width: 48px; height: 48px;
-
-  border-radius: 14px;
-
-  display: grid; place-items: center;
-
-  background: var(--lilac);
-
-  color: var(--purple);
-
-  margin-bottom: 16px;
-
-}
-
-.price-icon svg {
-
-  width: 24px; height: 24px;
-
-  stroke: currentColor; fill: none;
-
-  stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
-
-}
-
-.price-card:nth-child(2) .price-icon { background: var(--pink); }
-
-
-
-.price-card h3 { font-size: 20px; margin: 0 0 8px; }
-
-.price-card > p { font-size: 13px; color: var(--muted); min-height: 38px; margin-bottom: 4px; }
-
-
-
-.price { font: 800 40px Manrope; letter-spacing: -.05em; margin: 12px 0 6px; }
-
-.price small { font: 600 13px 'DM Sans'; letter-spacing: 0; color: var(--muted); }
-
-.old-price { text-decoration: line-through; color: #a1a1aa; font-size: 17px; font-weight: 700; margin-right: 10px; opacity: .85; }
-
-
-
-.price-card ul { list-style: none; padding: 0; margin: 16px 0 22px; flex: 1; }
-
-.price-card li { padding: 7px 0; color: #5e5875; font-size: 13px; display: flex; gap: 9px; }
-
-.price-card li:before { content: '✓'; color: var(--green); font-weight: 800; }
-
-.price-card .btn { width: 100%; }
-
-
-
-/* Künc endirim badge — düzgün görünən */
-
-.discount-corner {
-
-  position: absolute;
-
-  top: 10px;
-
-  right: -28px;
-
-  background: linear-gradient(135deg, #ef4444, #dc2626);
-
-  color: #fff;
-
-  font-size: 11px;
-
-  font-weight: 800;
-
-  padding: 5px 34px;
-
-  transform: rotate(45deg);
-
-  box-shadow: 0 3px 10px rgba(220, 38, 38, 0.4);
-
-  z-index: 2;
-
-  letter-spacing: 0.4px;
-
-  white-space: nowrap;
-
-  animation: pulseCorner 2s ease-in-out infinite;
-
-}
-
-@keyframes pulseCorner {
-
-  0%, 100% { box-shadow: 0 3px 10px rgba(220, 38, 38, 0.4); }
-
-  50% { box-shadow: 0 5px 16px rgba(220, 38, 38, 0.55); }
-
-}
-
-
-
-.campaign-title {
-
-  font-size: 11px; font-weight: 800; color: #dc2626;
-
-  text-transform: uppercase; letter-spacing: .5px;
-
-  margin: 8px 0 4px;
-
-  display: flex; align-items: center; gap: 6px;
-
-}
-
-.campaign-title svg {
-
-  width: 14px; height: 14px; flex-shrink: 0;
-
-  stroke: #dc2626; fill: none; stroke-width: 1.8;
-
-  stroke-linecap: round; stroke-linejoin: round;
-
-  animation: flameFlicker 1.4s ease-in-out infinite;
-
-}
-
-@keyframes flameFlicker {
-
-  0%, 100% { transform: scale(1) rotate(-2deg); opacity: 1; }
-
-  50% { transform: scale(1.12) rotate(2deg); opacity: 0.9; }
-
-}
-
-
-
-.price.has-discount { color: #dc2626; font-size: 42px; }
-
-.price.has-discount small { color: #dc2626; opacity: .8; }
-
-
-
-.price-card.on-sale {
-
-  border: 1.5px solid #fca5a5;
-
-  background: linear-gradient(165deg, #fff 0%, #fff5f5 100%);
-
-  box-shadow: 0 18px 45px rgba(220, 38, 38, 0.08);
-
-}
-
-.price-card.on-sale.featured {
-
-  border-color: #f87171;
-
-  box-shadow: 0 20px 50px rgba(220, 38, 38, 0.12);
-
-}
-
-.price-card.on-sale .price-icon {
-
-  background: #fee2e2;
-
-  color: #dc2626;
-
-}
-
-.price-card.on-sale .popular {
-
-  background: #fee2e2;
-
-  color: #dc2626;
-
-}
-
-
-
-.popular {
-
-  position: absolute;
-
-  left: 18px;
-
-  top: 17px;
-
-  background: var(--lilac);
-
-  color: var(--purple);
-
-  font-size: 10px;
-
-  font-weight: 800;
-
-  padding: 6px 9px;
-
-  border-radius: 99px;
-
-  z-index: 1;
-
-}
-
-
-
-.portfolio-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
-
-.work-card { border: 1px solid var(--line); border-radius: 22px; overflow: hidden; background: white; box-shadow: var(--shadow); transition: transform .25s; }
-
-.work-card:hover { transform: translateY(-4px); }
-
-.work-art { height: 235px; display: grid; place-items: center; position: relative; overflow: hidden; background: linear-gradient(145deg,#eae4ff,#fce4ee); }
-
-.work-art img { width: 100%; height: 100%; object-fit: cover; }
-
-.work-meta { padding: 19px 20px; }
-
-.work-meta small { color: var(--purple); font-weight: 800; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
-
-.work-meta h3 { font-size: 17px; margin: 6px 0; }
-
-
-
-.view-btn {
-
-  display: none; position: absolute; top: 10px; right: 10px; width: 36px; height: 36px;
-
-  border: none; border-radius: 50%; background: rgba(255,255,255,0.92); color: var(--purple);
-
-  align-items: center; justify-content: center; cursor: pointer; z-index: 5;
-
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15); backdrop-filter: blur(6px); transition: transform .2s;
-
-}
-
-.view-btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-
-.view-btn:active { transform: scale(0.9); }
-
-
-
-.portfolio-grid.collapsed .work-card:nth-child(n+3) { display: none; }
-
-.portfolio-toggle { display: flex; justify-content: center; margin-top: 28px; }
-
-.portfolio-toggle-btn {
-
-  display: inline-flex; align-items: center; gap: 8px;
-
-  background: var(--lilac); color: var(--purple); border: 1px solid #e0d9ff;
-
-  border-radius: 50px; padding: 12px 22px; font-size: 13px; font-weight: 800;
-
-  cursor: pointer; transition: all .25s ease;
-
-}
-
-.portfolio-toggle-btn:hover { background: var(--purple); color: #fff; border-color: var(--purple); }
-
-.portfolio-toggle-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.2; transition: transform .3s ease; }
-
-.portfolio-toggle-btn.open svg { transform: rotate(180deg); }
-
-
-
-.image-modal {
-
-  position: fixed; inset: 0; background: rgba(8,13,40,0.94);
-
-  display: flex; align-items: center; justify-content: center; padding: 20px;
-
-  z-index: 99999; opacity: 0; visibility: hidden; pointer-events: none;
-
-  transition: opacity .3s ease, visibility .3s ease; backdrop-filter: blur(8px);
-
-}
-
-.image-modal.active { opacity: 1; visibility: visible; pointer-events: auto; }
-
-.modal-image { max-width: 95vw; max-height: 85vh; object-fit: contain; border-radius: 12px; box-shadow: 0 20px 60px rgba(0,0,0,0.4); transform: scale(0.92); transition: transform .35s cubic-bezier(0.16,1,0.3,1); }
-
-.image-modal.active .modal-image { transform: scale(1); }
-
-.modal-close-btn {
-
-  position: absolute; top: 16px; right: 16px; width: 42px; height: 42px; border: none; border-radius: 50%;
-
-  background: rgba(255,255,255,0.95); color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer;
-
-  display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 16px rgba(0,0,0,0.25); transition: transform .2s;
-
-}
-
-.modal-close-btn:hover { transform: rotate(90deg); }
-
-
-
-.order-section { background: linear-gradient(130deg,#f3efff,#fff5f7); }
-
-.order-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 45px; align-items: start; }
-
-.order-copy h2 { font-size: clamp(32px,4vw,45px); margin: 17px 0; }
-
-.order-copy p { color: var(--muted); }
-
-.order-points { list-style: none; padding: 0; margin: 24px 0; }
-
-.order-points li {
-
-  padding: 8px 0;
-
-  color: #625c7c;
-
-  font-size: 13px;
-
-  display: flex;
-
-  align-items: center;
-
-  gap: 10px;
-
-}
-
-.order-points li svg {
-
-  width: 16px;
-
-  height: 16px;
-
-  flex-shrink: 0;
-
-  stroke: var(--purple);
-
-  fill: none;
-
-  stroke-width: 1.8;
-
-  stroke-linecap: round;
-
-  stroke-linejoin: round;
-
-}
-
-.order-form { background: white; border: 1px solid #eee8fb; border-radius: 25px; padding: 28px; box-shadow: 0 20px 60px #3e2b780c; }
-
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-
-.field { display: flex; flex-direction: column; gap: 7px; }
-
-.field.full { grid-column: 1/-1; }
-
-.field label { font-size: 12px; font-weight: 800; color: #5e5875; }
-
-.field input, .field select, .field textarea { width: 100%; border: 1px solid #e9e4f2; border-radius: 12px; padding: 12px 13px; outline: none; background: #fff; color: var(--ink); font-size: 13px; }
-
-.field input:focus, .field select:focus, .field textarea:focus { border-color: #a69aef; box-shadow: 0 0 0 3px #eeeaff; }
-
-.field textarea { min-height: 100px; resize: vertical; }
-
-.form-foot { display: flex; align-items: flex-start; gap: 10px; margin: 16px 0; color: #8a849f; font-size: 11px; }
-
-.form-foot input { margin-top: 4px; }
-
-.order-form .btn { width: 100%; }
-
-
-
-.about-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 35px; align-items: center; }
-
-.about-art { min-height: 300px; border-radius: 28px; overflow: hidden; position: relative; background: linear-gradient(145deg,#eae4ff,#fff0f4); }
-
-.about-img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; display: block; border-radius: 28px; }
-
-.about-copy h2 { font-size: clamp(30px,4vw,42px); }
-
-.about-copy p { color: var(--muted); margin-bottom: 14px; }
-
-.notice { border-radius: 14px; padding: 13px 15px; background: #f5f2ff; color: #6657be; font-size: 12px; margin-top: 18px; }
-
-
-
-.legal-grid { display: grid; grid-template-columns: 220px 1fr; gap: 35px; align-items: start; }
-
-.legal-nav { position: sticky; top: 110px; border: 1px solid var(--line); border-radius: 18px; padding: 18px; background: #fff; }
-
-.legal-nav strong { display: block; font: 800 13px Manrope; margin-bottom: 9px; }
-
-.legal-nav a { display: block; padding: 8px 0; font-size: 12px; color: var(--muted); }
-
-.legal-nav a:hover { color: var(--purple); }
-
-.legal-content { max-width: 800px; }
-
-.legal-content h3 { font-size: 19px; margin: 28px 0 10px; color: var(--ink); }
-
-.legal-content p, .legal-content li { color: #706b85; font-size: 14px; line-height: 1.75; margin-bottom: 12px; }
-
-.legal-content ul { padding-left: 20px; margin-bottom: 16px; }
-
-.legal-content strong { color: var(--ink); }
-
-.info-box { background: #f7f7ff; border: 1px solid #e7e5ff; border-radius: 14px; padding: 16px 18px; margin: 16px 0; font-size: 13px; color: #555; }
-
-
-
-.footer { background: #29243d; color: white; padding: 48px 0 20px; }
-
-.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 35px; padding-bottom: 35px; }
-
-.footer .brand { margin-bottom: 15px; }
-
-.footer .brand small { color: #b3accf; }
-
-.footer p { max-width: 320px; color: #b9b3ce; font-size: 12px; }
-
-.footer h3 { font-size: 13px; margin-bottom: 14px; }
-
-.footer-links { display: grid; gap: 9px; color: #c9c3db; font-size: 12px; }
-
-.footer-links a:hover { color: #fff; }
-
-.copyright { border-top: 1px solid #ffffff20; padding-top: 17px; display: flex; justify-content: space-between; gap: 15px; color: #aaa3c4; font-size: 11px; }
-
-
-
-.status { position: fixed; right: 20px; bottom: 20px; z-index: 60; max-width: min(390px,calc(100% - 40px)); background: #29243d; color: white; border-radius: 14px; padding: 13px 17px; box-shadow: 0 10px 30px #21163b30; font-size: 13px; opacity: 0; transform: translateY(12px); pointer-events: none; transition: .25s; }
-
-.status.show { opacity: 1; transform: none; }
-
-.status.success { background: #1c8066; }
-
-.status.error { background: #a33c56; }
-
-
-
-.notif-overlay { position: fixed; inset: 0; background: rgba(15,23,42,.65); backdrop-filter: blur(6px); z-index: 9999; display: none; align-items: center; justify-content: center; padding: 20px; }
-
-.notif-overlay.active { display: flex; }
-
-.notif-card { background: #fff; border-radius: 22px; padding: 28px 24px; max-width: 420px; width: 100%; text-align: center; box-shadow: 0 25px 60px rgba(0,0,0,.25); position: relative; animation: popIn .35s cubic-bezier(.16,1,.3,1); }
-
-@keyframes popIn { from { opacity: 0; transform: scale(.92) translateY(20px); } to { opacity: 1; transform: none; } }
-
-.notif-close { position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; border: none; background: #f1f5f9; border-radius: 50%; font-size: 18px; color: #64748b; cursor: pointer; }
-
-.notif-title { font: 800 1.25rem Manrope; margin: 8px 0 6px; }
-
-.notif-date { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
-
-.notif-msg { font-size: 14px; color: #555; line-height: 1.6; text-align: left; max-height: 220px; overflow-y: auto; white-space: pre-line; }
-
-.notif-btn { width: 100%; margin-top: 18px; }
-
-
-
-.sponsor-btn {
-
-  position: fixed; bottom: 24px; right: 24px; left: auto; z-index: 50;
-
-  width: 54px; height: 54px; border-radius: 50%;
-
-  background: linear-gradient(135deg,#6a59d7,#9e8ef0); color: #fff;
-
-  border: none; box-shadow: 0 8px 25px #6a59d745; cursor: pointer;
-
-  display: flex; align-items: center; justify-content: center; transition: .2s;
-
-}
-
-.sponsor-btn:hover { transform: scale(1.08); }
-
-.sponsor-btn svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.8; }
-
-
-
-.modal-overlay { position: fixed; inset: 0; background: rgba(15,23,42,.6); backdrop-filter: blur(5px); z-index: 2000; display: none; align-items: flex-end; justify-content: center; }
-
-.modal-overlay.active { display: flex; }
-
-.modal-sheet { width: 100%; max-width: 480px; background: #fff; border-radius: 24px 24px 0 0; padding: 24px 20px 30px; max-height: 85vh; overflow-y: auto; animation: slideUp .3s cubic-bezier(.16,1,.3,1); }
-
-@keyframes slideUp { from { transform: translateY(100%); } to { transform: none; } }
-
-.modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-
-.modal-header h3 { font: 800 1.15rem Manrope; }
-
-.close-x { width: 32px; height: 32px; border: none; background: #f1f5f9; border-radius: 50%; font-size: 18px; cursor: pointer; }
-
-
-
-.empty-note { grid-column: 1/-1; text-align: center; color: var(--muted); padding: 30px; border: 1px dashed #ded7ef; border-radius: 16px; font-size: 14px; }
-
-
-
-@media (max-width: 900px) {
-
-  .navlinks { gap: 12px; }
-
-  .navlinks a { font-size: 12px; }
-
-  .nav > .btn { display: none; }
-
-  .hero-grid { gap: 20px; }
-
-  .hero-visual { transform: scale(.9); }
-
-  .features { grid-template-columns: repeat(2,1fr); }
-
-  .portfolio-grid { grid-template-columns: repeat(2,1fr); gap: 14px; }
-
-  .order-grid { grid-template-columns: 1fr; gap: 20px; }
-
-  .footer-grid { grid-template-columns: 1.3fr 1fr; }
-
-  .about-panel { grid-template-columns: 1fr; gap: 25px; }
-
-  .legal-grid { grid-template-columns: 1fr; }
-
-  .legal-nav { position: static; margin-bottom: 20px; }
-
-}
-
-@media (max-width: 650px) {
-
-  .container { width: min(100% - 24px, 1160px); }
-
-  .top-note { font-size: 10px; padding: 6px 12px; }
-
-  .nav { height: 60px; }
-
-  .brand { font-size: 14px; gap: 8px; }
-
-  .brand-logo { width: 34px; height: 34px; border-radius: 10px; }
-
-  .brand small { font-size: 8px; }
-
-  .menu-toggle { display: block; padding: 8px; border-radius: 10px; }
-
-  .navlinks { display: none; position: absolute; top: 60px; left: 0; right: 0; background: white; border-bottom: 1px solid var(--line); padding: 12px 18px 16px; flex-direction: column; align-items: stretch; gap: 0; }
-
-  .navlinks.open { display: flex; }
-
-  .navlinks a { padding: 11px 0; border-bottom: 1px solid #f4f0fa; font-size: 13px; }
-
-
-
-  .hero { padding: 36px 0 28px; }
-
-  .hero-grid { grid-template-columns: 1fr; gap: 12px; }
-
-  .hero h1 { font-size: 32px; margin: 14px 0 12px; }
-
-  .hero p { font-size: 14px; margin-bottom: 18px; }
-
-  .hero-actions { gap: 8px; }
-
-  .btn { min-height: 40px; padding: 0 16px; font-size: 12px; border-radius: 12px; }
-
-  .hero-visual { min-height: 260px; transform: scale(.78); margin: -8px 0; }
-
-  .hero-book-img { width: 200px; max-height: 260px; }
-
-  .eyebrow { font-size: 10px; padding: 6px 10px; }
-
-
-
-  .section { padding: 48px 0; }
-
-  .section-head { margin-bottom: 24px; }
-
-  .section-head h2 { font-size: 26px; }
-
-  .section-head p { font-size: 13px; }
-
-
-
-  .features { grid-template-columns: 1fr; gap: 12px; }
-
-  .feature { padding: 20px; border-radius: 16px; }
-
-  .feature-icon { width: 42px; height: 42px; border-radius: 12px; margin-bottom: 14px; }
-
-  .feature-icon svg { width: 20px; height: 20px; }
-
-  .feature h3 { font-size: 16px; }
-
-  .feature p { font-size: 12px; }
-
-
-
-  .price-grid {
-
-    display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
-
-    -webkit-overflow-scrolling: touch; gap: 12px; padding: 0 2px 12px;
-
-    max-width: 100%; scrollbar-width: none;
-
-  }
-
-  .price-grid::-webkit-scrollbar { display: none; }
-
-  .price-card { flex: 0 0 82%; max-width: 290px; scroll-snap-align: center; margin: 0; padding: 22px 18px; border-radius: 18px; }
-
-  .price-icon { width: 42px; height: 42px; border-radius: 12px; margin-bottom: 12px; }
-
-  .price-icon svg { width: 20px; height: 20px; }
-
-  .price-card h3 { font-size: 17px; }
-
-  .price-card > p { font-size: 12px; min-height: 32px; }
-
-  .price { font-size: 32px; margin: 10px 0 4px; }
-
-  .price.has-discount { font-size: 34px; }
-
-  .price small { font-size: 12px; }
-
-  .old-price { font-size: 15px; }
-
-  .discount-corner { font-size: 10px; padding: 4px 28px; top: 12px; right: -26px; }
-
-  .campaign-title { font-size: 10px; }
-
-  .campaign-title svg { width: 12px; height: 12px; }
-
-  .price-card ul { margin: 12px 0 16px; }
-
-  .price-card li { font-size: 12px; padding: 6px 0; }
-
-  .price-card .btn { min-height: 38px; font-size: 12px; }
-
-  .popular { left: 14px; top: 14px; font-size: 9px; padding: 5px 8px; }
-
-
-
-  .portfolio-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
-
-  .work-card { border-radius: 14px; }
-
-  .work-art { height: auto; aspect-ratio: 1 / 1; }
-
-  .work-meta { padding: 10px 8px; }
-
-  .work-meta small { font-size: 8px; }
-
-  .work-meta h3 { font-size: 0.78rem; line-height: 1.25; }
-
-  .view-btn { display: flex; width: 30px; height: 30px; top: 7px; right: 7px; }
-
-  .view-btn svg { width: 15px; height: 15px; }
-
-  .portfolio-toggle { margin-top: 18px; }
-
-  .portfolio-toggle-btn { padding: 9px 16px; font-size: 12px; gap: 6px; }
-
-  .portfolio-toggle-btn svg { width: 14px; height: 14px; }
-
-
-
-  .order-form { padding: 18px; border-radius: 18px; }
-
-  .form-grid { grid-template-columns: 1fr; gap: 12px; }
-
-  .field label { font-size: 11px; }
-
-  .field input, .field select, .field textarea { padding: 10px 11px; font-size: 13px; border-radius: 10px; }
-
-  .field textarea { min-height: 80px; }
-
-  .form-foot { font-size: 10px; margin: 12px 0; }
-
-  .order-copy h2 { font-size: 26px; }
-
-  .order-copy p { font-size: 13px; }
-
-  .order-points li { font-size: 12px; }
-
-  .order-points li svg { width: 14px; height: 14px; }
-
-
-
-  .about-art { min-height: 200px; border-radius: 20px; }
-
-  .about-img { min-height: 200px; border-radius: 20px; }
-
-  .about-copy h2 { font-size: 24px; }
-
-  .about-copy p { font-size: 13px; }
-
-  .notice { font-size: 11px; padding: 11px 13px; }
-
-
-
-  .legal-content h3 { font-size: 16px; margin: 20px 0 8px; }
-
-  .legal-content p, .legal-content li { font-size: 13px; }
-
-  .info-box { font-size: 12px; padding: 12px 14px; }
-
-
-
-  .footer { padding: 36px 0 16px; }
-
-  .footer-grid { grid-template-columns: 1fr; gap: 20px; padding-bottom: 24px; }
-
-  .copyright { flex-direction: column; font-size: 10px; gap: 8px; }
-
-
-
-  .sponsor-btn { bottom: 14px; right: 14px; left: auto; width: 44px; height: 44px; }
-
-  .sponsor-btn svg { width: 20px; height: 20px; }
-
-
-
-  .notif-card { padding: 22px 18px; border-radius: 18px; max-width: 340px; }
-
-  .notif-close { width: 28px; height: 28px; font-size: 16px; top: 10px; right: 10px; }
-
-  .notif-title { font-size: 1.05rem; }
-
-  .notif-date { font-size: 11px; }
-
-  .notif-msg { font-size: 13px; max-height: 180px; }
-
-  .notif-btn { min-height: 40px; margin-top: 14px; font-size: 12px; }
-
-
-
-  .modal-sheet { padding: 18px 16px 24px; border-radius: 20px 20px 0 0; }
-
-  .modal-header h3 { font-size: 1rem; }
-
-  .close-x { width: 28px; height: 28px; font-size: 16px; }
-
-  .modal-sheet .field { margin-bottom: 12px !important; }
-
-  .modal-sheet .field label { font-size: 11px; }
-
-  .modal-sheet .field input,
-
-  .modal-sheet .field textarea { padding: 10px 11px; font-size: 13px; border-radius: 10px; }
-
-  .modal-sheet .btn { min-height: 40px; font-size: 12px; }
-
-
-
-  .modal-close-btn { width: 36px; height: 36px; font-size: 22px; top: 12px; right: 12px; }
-
-  .image-modal { padding: 12px; }
-
-  .status { right: 12px; bottom: 70px; font-size: 12px; padding: 11px 14px; border-radius: 12px; }
-
-}
-
-</style>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Gunel's Story - Ultra Luxury Web Admin</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👑</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-base: #F4F6F9;
+            --bg-surface: #FFFFFF;
+            --bg-card-subtle: #FAFBFD;
+            
+            --primary-dark: #0F172A;
+            --primary-blue: #3B49DF;
+            --primary-blue-hover: #2E3A8C;
+            
+            --sun-amber: #D97706;
+            --sun-amber-soft: #FEF3C7;
+            --sun-gradient: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+            
+            --text-main: #0F172A;
+            --text-muted: #64748B;
+            
+            --card-border-gold: #FDECD0;
+            --border-card: #E2E8F0;
+            
+            --success: #059669;
+            --success-bg: #D1FAE5;
+            --danger: #E11D48;
+            --danger-bg: #FFE4E6;
+            --whatsapp: #10B981;
+            --whatsapp-bg: #DCFCE7;
+            
+            --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.04);
+            --shadow-float: 0 14px 32px -4px rgba(217, 119, 6, 0.1);
+            
+            --radius-lg: 18px;
+            --radius-sm: 10px;
+            --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        body.dark-mode {
+            --bg-base: #060913;
+            --bg-surface: #0F172A;
+            --bg-card-subtle: #131C2E;
+            
+            --primary-dark: #F8FAFC;
+            --primary-blue: #4F46E5;
+            --primary-blue-hover: #4338CA;
+            
+            --text-main: #F8FAFC;
+            --text-muted: #94A3B8;
+            
+            --card-border-gold: rgba(245, 158, 11, 0.3);
+            --border-card: #1E293B;
+            
+            --success-bg: rgba(5, 150, 105, 0.25);
+            --danger-bg: rgba(225, 29, 72, 0.25);
+            --whatsapp-bg: rgba(16, 185, 129, 0.25);
+            
+            --shadow-subtle: 0 6px 22px rgba(0, 0, 0, 0.4);
+            --shadow-float: 0 14px 32px -4px rgba(0, 0, 0, 0.6);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; -webkit-tap-highlight-color: transparent; }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            overflow: hidden;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .login-view {
+            position: fixed; inset: 0; background: var(--bg-base); z-index: 5000;
+            display: flex; justify-content: center; align-items: center; padding: 20px;
+        }
+        .login-box {
+            width: 100%; max-width: 420px; background: var(--bg-surface); padding: 45px 36px;
+            border-radius: 28px; box-shadow: var(--shadow-float); border: 1.5px solid var(--card-border-gold); text-align: center;
+        }
+        .login-logo {
+            width: 68px; height: 68px; border-radius: 20px; background: var(--sun-gradient);
+            display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF;
+            box-shadow: 0 10px 25px rgba(245, 158, 11, 0.4); margin-bottom: 20px;
+        }
+        .login-logo svg { width: 32px; height: 32px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+        .login-box h2 { font-size: 1.6rem; font-weight: 800; color: var(--text-main); margin-bottom: 6px; }
+        .login-box p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 28px; }
+        .login-input-group { margin-bottom: 16px; text-align: left; }
+        .login-label { font-size: 0.76rem; font-weight: 800; color: var(--text-main); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; display: block; }
+        .login-input {
+            width: 100%; padding: 13px 18px; border-radius: var(--radius-sm); border: 1.5px solid var(--border-card);
+            font-size: 0.95rem; outline: none; background: var(--bg-card-subtle); color: var(--text-main); transition: var(--transition);
+        }
+        .login-input:focus { border-color: var(--primary-blue); background: var(--bg-surface); }
+        .login-btn {
+            width: 100%; padding: 14px; border-radius: var(--radius-sm); background: var(--primary-blue); color: #FFFFFF;
+            border: none; font-size: 0.98rem; font-weight: 800; cursor: pointer; margin-top: 10px;
+            box-shadow: 0 6px 20px rgba(59, 73, 223, 0.35); transition: var(--transition);
+        }
+        .login-btn:hover { background: var(--primary-blue-hover); transform: translateY(-1px); }
+        .login-error { display: none; margin-top: 14px; padding: 10px; border-radius: 8px; background: var(--danger-bg); color: var(--danger); font-size: 0.82rem; font-weight: 700; }
+
+        .admin-wrapper { display: flex; width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; position: relative; }
+
+        /* SIDEBAR (Desktop) */
+        .sidebar {
+            width: 290px; background: var(--bg-surface); border-right: 1.5px solid var(--border-card);
+            display: flex; flex-direction: column; justify-content: space-between; padding: 28px 20px; z-index: 100;
+        }
+        .sidebar-top { display: flex; flex-direction: column; gap: 32px; }
+        .sidebar-brand { display: flex; align-items: center; gap: 14px; padding: 0 6px; }
+        .brand-text h1 { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.9px; color: var(--sun-amber); font-weight: 800; }
+        .brand-text p { font-size: 1.05rem; color: var(--text-main); font-weight: 800; line-height: 1.2; }
+
+        .sidebar-menu { display: flex; flex-direction: column; gap: 8px; }
+        .nav-item {
+            display: flex; align-items: center; gap: 14px; width: 100%; padding: 13px 16px; border-radius: 12px;
+            background: transparent; border: none; color: var(--text-muted); cursor: pointer; font-size: 0.9rem; font-weight: 700;
+            text-align: left; transition: var(--transition);
+        }
+        .nav-item svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
+        .nav-item:hover { background: var(--bg-card-subtle); color: var(--text-main); }
+        .nav-item.active { background: var(--primary-blue); color: #FFFFFF; box-shadow: 0 6px 20px rgba(59, 73, 223, 0.35); }
+        .nav-item.active svg { stroke: #FFFFFF; }
+
+        .sidebar-footer { padding: 16px 8px 0; border-top: 1.5px solid var(--border-card); display: flex; flex-direction: column; gap: 12px; }
+        .admin-profile-info { font-size: 0.85rem; font-weight: 800; color: var(--text-main); }
+        .logout-btn {
+            background: var(--danger-bg); border: 1px solid rgba(225, 29, 72, 0.25); color: var(--danger);
+            padding: 10px 16px; border-radius: 10px; font-size: 0.82rem; font-weight: 800; cursor: pointer; transition: var(--transition); text-align: center;
+        }
+        .logout-btn:hover { background: #FEE2E2; }
+
+        .main-container { flex: 1; display: flex; flex-direction: column; overflow: hidden; background: var(--bg-base); }
+        
+        /* TOP NAVBAR */
+        .top-navbar {
+            height: 80px; background: var(--bg-surface); border-bottom: 1.5px solid var(--border-card);
+            display: flex; justify-content: space-between; align-items: center; padding: 0 36px;
+        }
+        .page-header-title { font-size: 1.35rem; font-weight: 800; color: var(--text-main); letter-spacing: -0.4px; display: block; }
+        
+        .mobile-header-box { display: none; align-items: center; gap: 8px; }
+        .mobile-header-logo { width: 30px; height: 30px; object-fit: cover; border-radius: 8px; border: 1px solid var(--card-border-gold); }
+        .mobile-header-text { display: flex; flex-direction: column; }
+        .page-brand-subtitle { font-size: 0.55rem; text-transform: uppercase; letter-spacing: 0.6px; color: var(--sun-amber); font-weight: 800; }
+        .mobile-welcome-title { font-size: 0.78rem; font-weight: 800; color: var(--text-main); line-height: 1.2; }
+        
+        .top-actions { display: flex; align-items: center; gap: 14px; }
+
+        .theme-toggle-btn, .icon-btn, .logout-chip-btn {
+            height: 40px; border-radius: 12px; background: var(--bg-card-subtle);
+            border: 1.5px solid var(--border-card); color: var(--text-main); display: flex; align-items: center; justify-content: center;
+            cursor: pointer; transition: var(--transition); position: relative; font-size: 0.8rem; font-weight: 800; padding: 0 12px;
+        }
+        .theme-toggle-btn, .icon-btn { width: 40px; padding: 0; }
+        .theme-toggle-btn svg, .icon-btn svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
+        .theme-toggle-btn:hover, .icon-btn:hover { border-color: var(--sun-amber); transform: scale(1.05); }
+        .icon-btn.has-alerts { border-color: var(--danger); background: var(--danger-bg); color: var(--danger); }
+        .logout-chip-btn { display: none; }
+        
+        .badge-count {
+            position: absolute; top: -5px; right: -5px; background: var(--danger); color: #fff;
+            font-size: 0.7rem; font-weight: 800; min-width: 19px; height: 19px; padding: 0 4px; border-radius: 10px;
+            display: flex; align-items: center; justify-content: center; border: 2px solid var(--bg-surface);
+        }
+
+        .content-scrollable { flex: 1; overflow-y: auto; padding: 36px; scrollbar-width: thin; }
+        .tab-view { display: none; }
+        .tab-view.active { display: block; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+        .section-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+        .section-header-row h2 { font-size: 1.15rem; font-weight: 800; color: var(--text-main); }
+        
+        .primary-action-btn {
+            background: var(--primary-blue); color: #FFFFFF; border: none; padding: 10px 18px; border-radius: var(--radius-sm);
+            font-size: 0.84rem; font-weight: 800; display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+            box-shadow: 0 6px 18px rgba(59, 73, 223, 0.3); transition: var(--transition);
+        }
+        .primary-action-btn:hover { background: var(--primary-blue-hover); transform: translateY(-1px); }
+        .primary-action-btn svg { width: 15px; height: 15px; stroke: #FFFFFF; stroke-width: 2.2; }
+
+        .pricing-manager-card {
+            background: var(--bg-surface); border-radius: var(--radius-lg); border: 1.5px solid var(--card-border-gold);
+            box-shadow: var(--shadow-subtle); margin-bottom: 24px; overflow: hidden; border-left: 6px solid var(--sun-amber); transition: var(--transition);
+        }
+        .pricing-manager-card.open { box-shadow: var(--shadow-float); }
+        .pricing-tab-buttons { display: flex; background: var(--bg-card-subtle); padding: 8px; border-bottom: 1.5px solid var(--border-card); gap: 8px; }
+        .pkg-tab-btn {
+            flex: 1; padding: 11px 16px; border-radius: 10px; border: 1.5px solid transparent; background: transparent;
+            color: var(--text-muted); font-size: 0.84rem; font-weight: 800; cursor: pointer; transition: var(--transition);
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+        }
+        .pkg-tab-btn svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2; }
+        .pkg-tab-btn.active { background: var(--bg-surface); color: var(--primary-blue); border-color: var(--border-card); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+
+        .pricing-preview-box {
+            background: var(--sun-amber-soft); border: 1.5px dashed var(--sun-amber); border-radius: 12px;
+            padding: 16px; margin-top: 16px; display: flex; justify-content: space-between; align-items: center;
+        }
+        .status-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+        .status-dot.active { background: var(--success); box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2); }
+        .status-dot.inactive { background: var(--sun-amber); }
+
+        .pricing-icon-box {
+            width: 36px; height: 36px; border-radius: 10px; background: var(--sun-amber-soft); color: var(--sun-amber);
+            display: flex; align-items: center; justify-content: center; border: 1.5px solid rgba(180, 83, 9, 0.25);
+        }
+        .pricing-icon-box svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+
+        .cards-column-list { display: flex; flex-direction: column; gap: 16px; width: 100%; }
+        .lux-card {
+            background: var(--bg-surface); border-radius: var(--radius-lg); border: 1.5px solid var(--card-border-gold);
+            box-shadow: var(--shadow-subtle); overflow: hidden; transition: var(--transition); display: flex; flex-direction: column; width: 100%;
+        }
+        .lux-card.open { border-color: var(--sun-amber); box-shadow: var(--shadow-float); }
+
+        .card-header-bar { padding: 18px 22px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; user-select: none; background: var(--bg-surface); }
+        .card-header-left { display: flex; align-items: center; gap: 14px; min-width: 0; }
+        .card-title-text { font-size: 1.02rem; font-weight: 800; color: var(--text-main); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+        .ticket-tag {
+            font-family: monospace; font-weight: 800; font-size: 0.8rem; color: var(--sun-amber);
+            background: var(--sun-amber-soft); padding: 4px 10px; border-radius: 6px; border: 1.5px solid rgba(217, 119, 6, 0.25);
+        }
+        .card-header-right { display: flex; align-items: center; gap: 12px; }
+        .status-pill {
+            font-size: 0.75rem; font-weight: 800; padding: 5px 10px; border-radius: 7px; display: inline-flex; align-items: center; gap: 6px;
+        }
+        .status-pill.waiting { background: #FEF3C7; color: #B45309; border: 1.5px solid #FDE68A; }
+        .status-pill.viewed { background: var(--success-bg); color: var(--success); border: 1.5px solid rgba(16, 185, 129, 0.3); }
+
+        .chevron-icon { width: 18px; height: 18px; color: var(--text-muted); transition: transform 0.25s ease; }
+        .lux-card.open .chevron-icon, .pricing-manager-card.open .chevron-icon { transform: rotate(180deg); color: var(--sun-amber); }
+
+        .card-body-content { display: none !important; padding: 20px 22px; border-top: 1.5px solid var(--border-card); background: var(--bg-card-subtle); }
+        .lux-card.open .card-body-content, .pricing-manager-card.open .card-body-content { display: block !important; }
+
+        .meta-grid { display: flex; flex-direction: column; gap: 10px; font-size: 0.88rem; margin-bottom: 16px; }
+        .meta-item { display: flex; justify-content: space-between; align-items: center; padding: 4px 0; border-bottom: 1px dashed var(--border-card); }
+        .meta-label { font-weight: 800; color: var(--text-muted); font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.4px; }
+        .meta-val { font-weight: 800; color: var(--text-main); text-align: right; max-width: 65%; }
+
+        .contact-inline-wrap { display: flex; align-items: center; gap: 10px; justify-content: flex-end; }
+        .contact-icon-btn {
+            width: 32px; height: 32px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center;
+            border: 1.5px solid var(--border-card); cursor: pointer; transition: var(--transition); text-decoration: none;
+        }
+        .btn-whatsapp-icon { background: var(--whatsapp-bg); color: var(--whatsapp); border-color: rgba(16, 185, 129, 0.3); }
+        .btn-eye-icon { background: var(--bg-surface); color: var(--text-main); }
+        .contact-icon-btn svg { width: 17px; height: 17px; fill: currentColor; }
+
+        .blurred-text { filter: blur(5px); user-select: none; transition: filter 0.2s ease; }
+        .unblurred-text { filter: blur(0); }
+
+        .card-actions-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1.5px solid var(--border-card); }
+        .action-chip {
+            padding: 8px 14px; border-radius: 8px; font-size: 0.78rem; font-weight: 800; border: 1.5px solid transparent; cursor: pointer;
+            display: inline-flex; align-items: center; gap: 6px; transition: var(--transition);
+        }
+        .chip-contract-create { background: #EEF2FF; color: #4F46E5; border-color: #C7D2FE; }
+        .chip-contract-view { background: var(--success-bg); color: var(--success); border-color: rgba(16, 185, 129, 0.35); }
+        .chip-delete { background: var(--danger-bg); color: var(--danger); border-color: #FECACA; }
+        .chip-status-toggle { background: #FEF3C7; color: #B45309; border-color: #FDE68A; }
+        .chip-status-toggle.checked { background: var(--success-bg); color: var(--success); border-color: #A7F3D0; }
+
+        .notice-content-box {
+            background: var(--bg-surface); padding: 14px; border-radius: 10px; border: 1.5px solid var(--border-card);
+            text-align: left; font-size: 0.88rem; line-height: 1.5; color: var(--text-main); margin: 8px 0 14px; word-break: break-word;
+        }
+
+        .ebook-card-body { display: flex; flex-direction: column; gap: 12px; }
+        .ebook-meta-label { font-size: 0.74rem; font-weight: 800; color: var(--sun-amber); text-transform: uppercase; letter-spacing: 0.5px; }
+        .ebook-link-text { color: var(--primary-blue); font-size: 0.86rem; word-break: break-all; text-decoration: underline; font-weight: 700; }
+        .btn-delete-full {
+            width: 100%; background: var(--danger-bg); color: var(--danger); border: 1.5px solid rgba(225, 29, 72, 0.25);
+            padding: 10px; border-radius: 8px; font-weight: 800; font-size: 0.8rem; cursor: pointer; transition: var(--transition);
+        }
+
+        .editor-toolbar {
+            display: flex; gap: 6px; margin-bottom: 8px; background: var(--bg-card-subtle);
+            padding: 6px; border-radius: 8px; border: 1.5px solid var(--border-card);
+        }
+        .editor-tool-btn {
+            background: var(--bg-surface); border: 1.5px solid var(--border-card); color: var(--text-main);
+            padding: 5px 10px; border-radius: 6px; font-size: 0.8rem; font-weight: 700; cursor: pointer; transition: var(--transition);
+        }
+
+        /* MOBİL BOTTOM NAVIGATION (Yenilənmiş hündürlük və boşluq) */
+        .mobile-bottom-nav {
+            display: none; 
+            position: fixed; 
+            bottom: 0; 
+            left: 0; 
+            right: 0; 
+            height: 76px;
+            background: var(--bg-surface); 
+            border-top: 1.5px solid var(--border-card);
+            z-index: 1000; 
+            justify-content: space-around; 
+            align-items: center;
+            padding: 0 4px 14px 4px; /* Alt hissədən səliqəli məsafə saxlayırıq */
+            box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.08);
+        }
+        .mobile-nav-item {
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            background: none; border: none; color: var(--text-muted); cursor: pointer; gap: 3px;
+            font-size: 0.62rem; font-weight: 800; flex: 1; height: 100%; transition: var(--transition);
+        }
+        .mobile-nav-item svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; }
+        .mobile-nav-item.active { color: var(--primary-blue); }
+        .mobile-nav-item.active svg { stroke: var(--primary-blue); }
+
+        /* Mərkəzi Qradiyent Dairəvi Düymə (İndi tam yuxarıda və səliqəli görünəcək) */
+        .mobile-nav-item.center-btn { position: relative; top: -16px; flex: 1; }
+        .center-btn-circle {
+            width: 52px; height: 52px; border-radius: 50%;
+            background: linear-gradient(135deg, #FF5E62 0%, #FF9966 100%);
+            display: flex; align-items: center; justify-content: center;
+            color: #FFFFFF; border: 3.5px solid var(--bg-surface);
+            box-shadow: 0 6px 18px rgba(255, 94, 98, 0.45);
+            font-size: 0.62rem; font-weight: 800; letter-spacing: -0.2px;
+            transition: transform 0.2s ease;
+        }
+
+        /* RESPONSIVE MEDIA QUERY (Mobil üçün zərif, incə və minimalist stil) */
+        @media (max-width: 768px) {
+            .sidebar { display: none !important; }
+            .mobile-bottom-nav { display: flex !important; }
+            .content-scrollable { padding: 10px; padding-bottom: 80px; }
+            .top-navbar { padding: 0 14px; height: 56px; }
+            
+            .page-header-title { display: none !important; }
+            .mobile-header-box { display: flex !important; }
+            .logout-chip-btn { display: flex !important; height: 32px; font-size: 0.68rem; padding: 0 7px; border-radius: 8px; }
+            
+            /* Kartlar və Yazılar Daha Kiçik və Zərif */
+            .section-header-row h2 { font-size: 0.88rem !important; }
+            .primary-action-btn { padding: 6px 10px; font-size: 0.7rem; border-radius: 7px; gap: 4px; }
+            .primary-action-btn svg { width: 12px; height: 12px; }
+            
+            .lux-card { border-radius: 12px; margin-bottom: 10px; }
+            .card-header-bar { padding: 10px 12px; }
+            .card-title-text { font-size: 0.82rem; }
+            .ticket-tag { font-size: 0.68rem; padding: 2px 5px; }
+            .status-pill { font-size: 0.62rem; padding: 3px 6px; }
+            
+            .meta-grid { font-size: 0.74rem; gap: 5px; margin-bottom: 10px; }
+            .meta-label { font-size: 0.64rem; }
+            .action-chip { padding: 5px 8px; font-size: 0.65rem; border-radius: 5px; gap: 3px; }
+            .notice-content-box { padding: 8px; font-size: 0.76rem; line-height: 1.35; margin: 4px 0 8px; }
+            
+            /* Qiymət kartı mobildə minimalist ölçü */
+            .pricing-manager-card { border-radius: 12px; margin-bottom: 14px; }
+            .pkg-tab-btn { padding: 7px 8px; font-size: 0.72rem; gap: 4px; }
+            .pkg-tab-btn svg { width: 14px; height: 14px; }
+            .form-input-lux { padding: 8px 10px; font-size: 0.82rem; margin-bottom: 10px; border-radius: 8px; }
+            .form-label-lux { font-size: 0.68rem; margin-bottom: 3px; }
+            .pricing-preview-box { padding: 10px; margin-top: 10px; border-radius: 9px; }
+            #previewNewPrice { font-size: 0.95rem !important; }
+            #previewOldPrice { font-size: 0.76rem !important; }
+            #previewCampaignTitle { font-size: 0.65rem !important; }
+            #previewDiscountAmount { font-size: 0.62rem !important; }
+        }
+
+        /* MODALLAR (Aşağıdan sıfırdan slide-up ilə açılır) */
+        .lux-modal-overlay {
+            position: fixed; inset: 0; background: rgba(15, 23, 42, 0.65); backdrop-filter: blur(4px);
+            display: none; align-items: flex-end; justify-content: center; z-index: 2000;
+        }
+        .lux-modal-overlay.active { display: flex; animation: fadeInOverlay 0.2s ease; }
+        @keyframes fadeInOverlay { from { opacity: 0; } to { opacity: 1; } }
+
+        .lux-modal-sheet {
+            width: 100%; max-width: 600px; background: var(--bg-surface);
+            border-top-left-radius: 22px; border-top-right-radius: 22px;
+            padding: 20px 16px 24px; max-height: 85vh; overflow-y: auto;
+            border: 1.5px solid var(--card-border-gold); box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.2);
+            animation: slideUpSheet 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes slideUpSheet { from { transform: translateY(100%); } to { transform: translateY(0); } }
+
+        .modal-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+        .modal-header-row h3 { font-size: 1rem; font-weight: 800; color: var(--text-main); }
+        .close-btn {
+            background: var(--bg-card-subtle); border: 1.5px solid var(--border-card); width: 28px; height: 28px; border-radius: 50%;
+            cursor: pointer; font-size: 0.95rem; color: var(--text-muted); display: flex; align-items: center; justify-content: center;
+        }
+
+        .form-label-lux { font-size: 0.72rem; font-weight: 800; color: var(--text-main); margin-bottom: 4px; display: block; text-transform: uppercase; letter-spacing: 0.4px; }
+        .form-input-lux {
+            width: 100%; padding: 10px 12px; border-radius: var(--radius-sm); border: 1.5px solid var(--border-card);
+            font-size: 0.85rem; margin-bottom: 12px; outline: none; background: var(--bg-card-subtle); color: var(--text-main); transition: var(--transition);
+        }
+        .form-input-lux:focus { border-color: var(--primary-blue); background: var(--bg-surface); }
+
+        .fullscreen-viewer {
+            position: fixed; inset: 0; background: rgba(0, 0, 0, 0.92); backdrop-filter: blur(10px);
+            z-index: 3000; display: none; align-items: center; justify-content: center; flex-direction: column; padding: 16px;
+        }
+        .fullscreen-viewer.active { display: flex; }
+        .fullscreen-img { max-width: 90%; max-height: 75%; object-fit: contain; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+    </style>
 </head>
 
 <body>
 
+    <!-- GİRİŞ EKRANI -->
+    <div class="login-view" id="loginScreen">
+        <div class="login-box">
+            <div class="login-logo">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+            </div>
+            <h2>Admin Girişi</h2>
+            <p>Gunel's Story İdarəetmə Paneli</p>
 
+            <div class="login-input-group">
+                <label class="login-label">İstifadəçi adı</label>
+                <input type="text" id="loginUsername" class="login-input" placeholder="İstifadəçi adı">
+            </div>
 
-<div class="top-note">Balacaların dünyasına aid unudulmaz hekayələr — sevgi ilə hazırlanır</div>
+            <div class="login-input-group">
+                <label class="login-label">Şifrə</label>
+                <input type="password" id="loginPassword" class="login-input" placeholder="••••••••">
+            </div>
 
+            <button type="button" class="login-btn" id="loginSubmitBtn" onclick="handleAdminLogin()">Daxil Ol</button>
+            <div class="login-error" id="loginErrorMsg">İstifadəçi adı və ya şifrə yanlışdır!</div>
+        </div>
+    </div>
 
+    <!-- RESPONSIVE LAYOUT -->
+    <div class="admin-wrapper">
+        <!-- SOL SIDEBAR (Desktop) -->
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <div class="sidebar-brand">
+                    <div style="background: none; box-shadow: none; padding: 0;">
+                        <img src="logo.png" alt="Gunel's Story Logo" style="width: 46px; height: 46px; object-fit: cover; border-radius: 14px; border: 1.5px solid var(--card-border-gold);" onerror="this.style.display='none'">
+                    </div>
+                    <div class="brand-text">
+                        <h1>Gunel's Story</h1>
+                        <p>Web Admin</p>
+                    </div>
+                </div>
 
-<header class="header">
+                <nav class="sidebar-menu">
+                    <button class="nav-item active" onclick="switchNavTab('orders', this)">
+                        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        <span>Sifarişlər</span>
+                    </button>
+                    <button class="nav-item" onclick="switchNavTab('requests', this)">
+                        <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                        <span>Müraciətlər & Təkliflər</span>
+                    </button>
+                    <button class="nav-item" onclick="switchNavTab('portfolio', this)">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+                        <span>Portfolio İdarəetmə</span>
+                    </button>
+                    <button class="nav-item" onclick="switchNavTab('notifications', this)">
+                        <svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                        <span>Qiymət & Kampaniyalar</span>
+                    </button>
+                    <button class="nav-item" onclick="switchNavTab('ebook', this)">
+                        <svg viewBox="0 0 24 24"><path d="M21 2l-2 2m-1.5 1.5L14 9l-1.5-1.5-1.5 1.5 1.5 1.5L10 13l-4 4-3 1 1-3 4-4 2.5 2.5 1.5-1.5-1.5-1.5 3.5-3.5z"></path><circle cx="7.5" cy="16.5" r="1.5"></circle></svg>
+                        <span>E-Kitab Kodları</span>
+                    </button>
+                </nav>
+            </div>
 
-  <div class="container nav">
+            <div class="sidebar-footer">
+                <div class="admin-profile-info" id="sidebarAdminUser">İstifadəçi: Günel</div>
+                <button type="button" class="logout-btn" onclick="handleAdminLogout()">Hesabdan Çıx</button>
+            </div>
+        </aside>
 
-    <a class="brand" href="#home">
+        <!-- MAIN CONTAINER -->
+        <div class="main-container">
+            <header class="top-navbar">
+                <!-- Veb başlıq (Kompüterdə təmiz və dəyişməz qalır) -->
+                <h2 class="page-header-title" id="pageMainTitle">Sifarişlər İdarəetməsi</h2>
+                
+                <!-- Mobil başlıq (Loqo və salamlama ilə, yalnız mobildə görünür) -->
+                <div class="mobile-header-box">
+                    <img src="logo.png" alt="Logo" class="mobile-header-logo" onerror="this.style.display='none'">
+                    <div class="mobile-header-text">
+                        <span class="page-brand-subtitle">Gunel's Story Admin</span>
+                        <h2 class="mobile-welcome-title" id="mobileWelcomeText">Salam, xoş gəlmisən Günel</h2>
+                    </div>
+                </div>
 
-      <img src="image/logo.png" alt="Gunel’s Story" class="brand-logo">
+                <div class="top-actions">
+                    <button type="button" class="theme-toggle-btn" onclick="toggleThemeMode()" title="Rejimi Dəyiş">
+                        <svg id="moonIcon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                        <svg id="sunIcon" style="display:none;" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    </button>
 
-      <span>Gunel’s Story<small>GÜNƏŞ KİMİ PARLAYAN UŞAQLAR</small></span>
+                    <button class="icon-btn" id="bellBtn" title="Bildirişlər">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                        </svg>
+                        <span class="badge-count" id="totalBadge" style="display:none;">0</span>
+                    </button>
+                    <!-- Çıxış düyməsi yalnız mobildə yuxarı sağda görünür -->
+                    <button type="button" class="logout-chip-btn" onclick="handleAdminLogout()" title="Çıxış et">Çıxış</button>
+                </div>
+            </header>
 
-    </a>
+            <main class="content-scrollable">
+                <!-- 1. SİFARİŞLƏR -->
+                <section class="tab-view active" id="ordersTab">
+                    <div class="section-header-row"><h2>Gələn Sifarişlər Siyahısı</h2></div>
+                    <div id="ordersListContainer" class="cards-column-list"><p style="color: var(--text-muted);">Yüklənir...</p></div>
+                </section>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Menyu">☰</button>
+                <!-- 2. MÜRACİƏTLƏR -->
+                <section class="tab-view" id="requestsTab">
+                    <div class="section-header-row"><h2>Sponsorluq və Əməkdaşlıq Müraciətləri</h2></div>
+                    <div id="requestsListContainer" class="cards-column-list"><p style="color: var(--text-muted);">Yüklənir...</p></div>
+                </section>
 
-    <nav class="navlinks" id="navlinks">
+                <!-- 3. PORTFOLIO -->
+                <section class="tab-view" id="portfolioTab">
+                    <div class="section-header-row">
+                        <h2>Portfolio Kitab Nümunələri</h2>
+                        <button class="primary-action-btn" onclick="openAddBookModal()">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            Yeni Kitab Əlavə Et
+                        </button>
+                    </div>
+                    <div id="portfolioListContainer" class="cards-column-list"><p style="color: var(--text-muted);">Yüklənir...</p></div>
+                </section>
 
-      <a href="#home">Əsas səhifə</a>
+                <!-- 4. BİLDİRİŞ & QİYMƏT -->
+                <section class="tab-view" id="notificationsTab">
+                    <div class="section-header-row">
+                        <h2>Qiymət və Kampaniya İdarəetməsi</h2>
+                        <button class="primary-action-btn" onclick="openNotificationModal()">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            Yeni Bildiriş Yarat
+                        </button>
+                    </div>
 
-      <a href="#about">Haqqımızda</a>
+                    <!-- QİYMƏT İDARƏETMƏ KARTI -->
+                    <div class="pricing-manager-card" id="pricingManagerCard">
+                        <div class="card-header-bar" onclick="toggleAccordionById('pricingManagerCard')">
+                            <div class="card-header-left">
+                                <div class="pricing-icon-box">
+                                    <svg viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+                                </div>
+                                <span class="card-title-text">Endirim və Qiymət Tənzimləmələri</span>
+                            </div>
+                            <div class="card-header-right">
+                                <span class="status-pill waiting" id="mainPricingStatusPill">İdarə et</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                            </div>
+                        </div>
 
-      <a href="#pricing">Qiymətlər</a>
+                        <div class="card-body-content">
+                            <div class="pricing-tab-buttons">
+                                <button type="button" class="pkg-tab-btn active" id="tabBtnPrinted" onclick="switchPricingPackage('printed')">
+                                    <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                                    <span>Çap Olunmuş Kitab</span>
+                                </button>
+                                <button type="button" class="pkg-tab-btn" id="tabBtnEbook" onclick="switchPricingPackage('ebook')">
+                                    <svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                                    <span>E-Kitab (PDF)</span>
+                                </button>
+                            </div>
 
-      <a href="#portfolio">Portfolio</a>
+                            <div style="padding-top: 14px;">
+                                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                                    <span id="currentPkgLabel" style="font-size:0.82rem; font-weight:800; color:var(--text-main);">
+                                        Çap Olunmuş Kitabın Endirim Tənzimləmələri
+                                    </span>
+                                    <span class="status-pill" id="discountStatusBadge" style="background:#FEF3C7; color:#B45309;">
+                                        <span class="status-dot inactive" id="discountStatusDot"></span>
+                                        <span id="discountStatusText">Deaktiv</span>
+                                    </span>
+                                </div>
 
-      <a href="#order">Sifariş</a>
+                                <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; margin-bottom:10px;">
+                                    <div>
+                                        <label class="form-label-lux">Köhnə Qiymət (AZN) *</label>
+                                        <input type="number" id="basePriceInput" class="form-input-lux" style="margin-bottom:0;" placeholder="80" oninput="calculateDiscount()">
+                                    </div>
+                                    <div>
+                                        <label class="form-label-lux">Yeni Qiymət (AZN) *</label>
+                                        <input type="number" id="salePriceInput" class="form-input-lux" style="margin-bottom:0;" placeholder="64" oninput="calculateDiscount()">
+                                    </div>
+                                </div>
 
-      <a href="#terms">Xidmət şərtləri</a>
+                                <div style="margin-bottom:10px;">
+                                    <label class="form-label-lux">Kampaniya Başlığı</label>
+                                    <input type="text" id="campaignNoteInput" class="form-input-lux" style="margin-bottom:0;" placeholder="Məsələn: Payız Fürsəti!" oninput="calculateDiscount()">
+                                </div>
 
-      <a href="#privacy">Məxfilik siyasəti</a>
+                                <div class="pricing-preview-box">
+                                    <div>
+                                        <div id="previewCampaignTitle" style="font-size:0.72rem; font-weight:800; color:var(--sun-amber); text-transform:uppercase;">PAYIZ FÜRSƏTİ!</div>
+                                        <div style="display:flex; align-items:baseline; gap:8px; margin-top:2px;">
+                                            <span id="previewOldPrice" style="text-decoration:line-through; color:var(--text-muted); font-size:0.82rem; font-weight:700;">80 AZN</span>
+                                            <span id="previewNewPrice" style="font-size:1.05rem; font-weight:800; color:var(--primary-dark);">64 AZN</span>
+                                        </div>
+                                        <div id="previewDiscountAmount" style="font-size:0.68rem; color:var(--success); font-weight:700; margin-top:2px;">Qənaət: 16 AZN</div>
+                                    </div>
+                                    <span id="previewDiscountBadge" class="status-pill" style="background:var(--danger-bg); color:var(--danger); font-size:0.78rem; font-weight:800; padding:5px 10px;">-20%</span>
+                                </div>
 
+                                <div style="display:flex; justify-content:space-between; align-items:center; margin-top:12px;">
+                                    <label style="display:flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; cursor:pointer;">
+                                        <input type="checkbox" id="discountActiveCheckbox" style="width:16px; height:16px; accent-color:var(--primary-blue);" onchange="updatePreviewStatus(this.checked)">
+                                        Endirimi Aktiv Et
+                                    </label>
+                                    <button type="button" class="primary-action-btn" id="saveDiscountBtn" onclick="saveCurrentPackagePricing()">Yadda Saxla</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="notificationsListContainer" class="cards-column-list"><p style="color: var(--text-muted);">Yüklənir...</p></div>
+                </section>
+
+                <!-- 5. E-KİTAB KODLARI -->
+                <section class="tab-view" id="ebookTab">
+                    <div class="section-header-row">
+                        <h2>E-Kitab Yükləmə Kodları</h2>
+                        <button class="primary-action-btn" onclick="openCodeModal()">
+                            <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            Yeni Kod Yarat
+                        </button>
+                    </div>
+                    <div id="codesListContainer" class="cards-column-list"><p style="color: var(--text-muted);">Yüklənir...</p></div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- MOBİL BOTTOM NAVIGATION -->
+    <nav class="mobile-bottom-nav">
+        <button class="mobile-nav-item" onclick="switchNavTab('requests', this)">
+            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            <span>Müraciət</span>
+        </button>
+        <button class="mobile-nav-item" onclick="switchNavTab('portfolio', this)">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            <span>Portfolio</span>
+        </button>
+        
+        <button class="mobile-nav-item center-btn active" onclick="switchNavTab('orders', this)">
+            <div class="center-btn-circle">Sifarişlər</div>
+        </button>
+        
+        <button class="mobile-nav-item" onclick="switchNavTab('notifications', this)">
+            <svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+            <span>Bildiriş</span>
+        </button>
+        <button class="mobile-nav-item" onclick="switchNavTab('ebook', this)">
+            <svg viewBox="0 0 24 24"><path d="M21 2l-2 2m-1.5 1.5L14 9l-1.5-1.5-1.5 1.5 1.5 1.5L10 13l-4 4-3 1 1-3 4-4 2.5 2.5 1.5-1.5-1.5-1.5 3.5-3.5z"></path><circle cx="7.5" cy="16.5" r="1.5"></circle></svg>
+            <span>E-Kitab</span>
+        </button>
     </nav>
 
-    <a class="btn" href="#order">Hekayəni sifariş et <span>↗</span></a>
-
-  </div>
-
-</header>
-
-
-
-<main>
-
-  <section class="hero" id="home">
-
-    <div class="container hero-grid">
-
-      <div>
-
-        <span class="eyebrow"><i></i>UŞAQLAR ÜÇÜN FƏRDİ HEKAYƏLƏR</span>
-
-        <h1>Hər uşağın hekayəsi <span>sehrlidir.</span></h1>
-
-        <p>Övladınızın özünün baş qəhrəman olduğu, xatirələrə çevrilən xüsusi hekayələr və fərdi hədiyyələr hazırlayırıq.</p>
-
-        <div class="hero-actions">
-
-          <a class="btn" href="#order">Öz hekayəni yarat <span>→</span></a>
-
-          <a class="btn light" href="#portfolio">Nümunələrə bax</a>
-
+    <!-- MODALLAR -->
+    <div class="lux-modal-overlay" id="contractModal">
+        <div class="lux-modal-sheet">
+            <div class="modal-header-row">
+                <h3 id="contractSheetTitle">Müqavilə</h3>
+                <button class="close-btn" onclick="closeSheet('contractModal')">×</button>
+            </div>
+            <div id="contractRenderContent" style="font-size:0.86rem; line-height:1.6; max-height: 50vh; overflow-y:auto; padding: 12px; background: #FFFFFF; border-radius: 8px; border: 1.5px solid var(--border-card); margin-bottom: 14px; color:#111;"></div>
+            <div style="display:flex; justify-content:flex-end; gap:8px;">
+                <button class="action-chip" style="background:#e2e8f0; color:#1e293b;" onclick="closeSheet('contractModal')">Bağla</button>
+                <button class="primary-action-btn" onclick="downloadContractPDF()">PDF İxrac Et</button>
+            </div>
         </div>
+    </div>
 
-        <div class="trust">
-
-          <div class="avatars">
-
-            <span><svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
-
-            <span><svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-
-            <span><svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></span>
-
-          </div>
-
-          <span>Kiçik qəhrəmanlar üçün böyük xatirələr</span>
-
+    <div class="lux-modal-overlay" id="bookModal">
+        <div class="lux-modal-sheet">
+            <div class="modal-header-row">
+                <h3 id="bookModalTitle">Yeni Kitab Əlavə Et</h3>
+                <button class="close-btn" onclick="closeSheet('bookModal')">×</button>
+            </div>
+            <input type="hidden" id="bookDocId">
+            <label class="form-label-lux">Kitabın adı</label>
+            <input type="text" id="bookNameInput" class="form-input-lux" placeholder="Sehrli nağıllar...">
+            <label class="form-label-lux">Müəllif adı</label>
+            <input type="text" id="bookAuthorInput" class="form-input-lux" placeholder="Psixoloq Günel Mahmudqızı">
+            <label class="form-label-lux">Kitab şəkli (Şəkil faylı)</label>
+            <input type="file" id="bookImageFile" accept="image/*" class="form-input-lux">
+            <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:8px;">
+                <button class="action-chip" style="background:#e2e8f0; color:#1e293b;" onclick="closeSheet('bookModal')">İmtina</button>
+                <button class="primary-action-btn" onclick="savePortfolioBook()">Yadda Saxla</button>
+            </div>
         </div>
+    </div>
 
-      </div>
+    <div class="lux-modal-overlay" id="noticeModal">
+        <div class="lux-modal-sheet">
+            <div class="modal-header-row">
+                <h3 id="noticeModalTitle">Yeni Bildiriş</h3>
+                <button class="close-btn" onclick="closeSheet('noticeModal')">×</button>
+            </div>
+            <input type="hidden" id="noticeDocId">
+            <label class="form-label-lux">Bildiriş Başlığı *</label>
+            <input type="text" id="noticeTitleInput" class="form-input-lux" placeholder="Başlıq daxil edin">
+            <label class="form-label-lux">Məzmun *</label>
+            
+            <div class="editor-toolbar">
+                <button type="button" class="editor-tool-btn" onclick="formatNoticeText('b')"><b>B</b> (Qalın)</button>
+                <button type="button" class="editor-tool-btn" onclick="formatNoticeText('i')"><i>I</i> (İtalik)</button>
+                <button type="button" class="editor-tool-btn" onclick="formatNoticeText('u')"><u>U</u> (Altı xətli)</button>
+                <button type="button" class="editor-tool-btn" onclick="insertNoticeLink()">🔗 Link</button>
+            </div>
 
-      <div class="hero-visual">
-
-        <div class="hero-orbit"></div>
-
-        <div class="storybook">
-
-          <img src="image/hero-book.png" alt="Mənim sehrli hekayəm" class="hero-book-img">
-
+            <textarea id="noticeMessageInput" class="form-input-lux" style="min-height:95px;" placeholder="Bildiriş mətni..."></textarea>
+            
+            <label style="display:flex; align-items:center; gap:6px; font-size:0.78rem; font-weight:700; margin-bottom:14px; cursor:pointer;">
+                <input type="checkbox" id="noticePublishCheckbox" checked style="width:16px; height:16px;">
+                Saytda aktivləşdir (Publish)
+            </label>
+            <div style="display:flex; justify-content:flex-end; gap:8px;">
+                <button class="action-chip" style="background:#e2e8f0; color:#1e293b;" onclick="closeSheet('noticeModal')">İmtina</button>
+                <button class="primary-action-btn" onclick="saveNoticeData()">Yadda Saxla</button>
+            </div>
         </div>
+    </div>
 
-        <div class="floating one">
-
-          <svg class="float-icon" viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-
-            <path d="M15 4V2"/><path d="M15 16v-2"/><path d="M8 9h2"/><path d="M20 9h2"/>
-
-            <path d="M17.8 11.8 19 13"/><path d="M15 9h0"/><path d="M17.8 6.2 19 5"/>
-
-            <path d="m3 21 9-9"/><path d="M12.2 6.2 11 5"/>
-
-          </svg>
-
-          Fərdi hazırlanır
-
+    <div class="lux-modal-overlay" id="codeModal">
+        <div class="lux-modal-sheet">
+            <div class="modal-header-row">
+                <h3>Yeni E-Kitab Yükləmə Kodu</h3>
+                <button class="close-btn" onclick="closeSheet('codeModal')">×</button>
+            </div>
+            <label class="form-label-lux">Unikal Kod *</label>
+            <div style="display:flex; gap:8px; margin-bottom:12px;">
+                <input type="text" id="newBookCode" class="form-input-lux" style="margin-bottom:0; font-weight:700; font-family:monospace;" placeholder="GNL-2CT3">
+                <button type="button" class="primary-action-btn" onclick="generateCodeRandom()">Random</button>
+            </div>
+            <label class="form-label-lux">Google Drive Linki *</label>
+            <input type="text" id="newDriveLink" class="form-input-lux" placeholder="https://drive.google.com/...">
+            <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:8px;">
+                <button class="action-chip" style="background:#e2e8f0; color:#1e293b;" onclick="closeSheet('codeModal')">İmtina</button>
+                <button class="primary-action-btn" id="saveCodeBtn" onclick="saveNewEbookCode()">Yarat</button>
+            </div>
         </div>
-
-        <div class="floating two">
-
-          <svg class="float-icon" viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-
-            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
-
-          </svg>
-
-          Sevgi ilə yaradılır
-
-        </div>
-
-        <b class="spark s1">✦</b>
-
-        <b class="spark s2">✧</b>
-
-      </div>
-
     </div>
 
-  </section>
-
-
-
-  <section class="section" id="about">
-
-    <div class="container about-panel">
-
-      <div class="about-art">
-
-        <img src="image/biz.jpg" alt="Haqqımızda" class="about-img">
-
-      </div>
-
-      <div class="about-copy">
-
-        <span class="eyebrow"><i></i> HAQQIMIZDA</span>
-
-        <h2>Uşağınızın dünyasına açılan kiçik bir sehr.</h2>
-
-        <p>Gunel’s Story uşaqlar üçün fərdi hekayələr hazırlayan yaradıcı layihədir. Layihənin yaradıcısı uşaq və yeniyetmə psixoloqu günel Əbilovadır. Hər hekayəni balacanın maraqlarına, xəyallarına və xüsusi anlarına uyğunlaşdırırıq.</p>
-
-        <p>Bizim üçün hər sifariş sadəcə bir məhsul deyil — ailənin illərlə saxlayacağı xatirədir.</p>
-
-        <div class="notice">Hər detalın mərkəzində uşağın öz hekayəsi, təxəyyülü və sevinc hissi dayanır.</div>
-
-      </div>
-
+    <!-- FULLSCREEN IMAGE VIEWER -->
+    <div class="fullscreen-viewer" id="fullscreenViewer" onclick="closeFullscreenImage()">
+        <img src="" id="fullscreenImgElement" class="fullscreen-img" alt="Böyük Baxış">
+        <p id="fullscreenImgCaption" style="color:#fff; margin-top:12px; font-weight:700; font-size:0.85rem;"></p>
     </div>
 
-  </section>
-
-
-
-  <section class="section soft">
-
-    <div class="container">
-
-      <div class="section-head">
-
-        <span class="eyebrow"><i></i> NİYƏ GUNEL’S STORY?</span>
-
-        <h2>Adi hədiyyədən daha çoxu</h2>
-
-        <p>Şəxsi toxunuş, diqqətlə hazırlanmış məzmun və yadda qalan təqdimat.</p>
-
-      </div>
-
-      <div class="features">
-
-        <article class="feature">
-
-          <div class="feature-icon">
-
-            <svg viewBox="0 0 24 24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-
-              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
-
-              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-
-            </svg>
-
-          </div>
-
-          <h3>Baş qəhrəman sizin uşağınızdır</h3>
-
-          <p>Hekayənin mərkəzində balacanızın adı, arzuları və sevdiyi mövzular dayanır.</p>
-
-        </article>
-
-        <article class="feature">
-
-          <div class="feature-icon">
-
-            <svg viewBox="0 0 24 24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-
-              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5Z"/>
-
-              <path d="M8 7h8"/><path d="M8 11h8"/>
-
-            </svg>
-
-          </div>
-
-          <h3>Fərdi yanaşma</h3>
-
-          <p>Hər sifarişə ayrıca yanaşılır, detallar sizin təqdim etdiyiniz məlumatlara uyğun hazırlanır.</p>
-
-        </article>
-
-        <article class="feature">
-
-          <div class="feature-icon">
-
-            <svg viewBox="0 0 24 24" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-
-              <rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/>
-
-              <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
-
-              <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 4.8 0 0 1 12 8a4.8 4.8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
-
-            </svg>
-
-          </div>
-
-          <h3>Yadda qalan hədiyyə</h3>
-
-          <p>Ad günü, xüsusi gün və ya sadəcə sevindirmək üçün mənalı və fərqli seçim.</p>
-
-        </article>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <section class="section" id="pricing">
-
-    <div class="container">
-
-      <div class="section-head">
-
-        <span class="eyebrow"><i></i> QİYMƏTLƏR</span>
-
-        <h2>Büdcənizə uyğun seçimlər...</h2>
-
-        
-
-      </div>
-
-      <div class="price-grid" id="priceGrid">
-
-        <div class="empty-note">Qiymətlər yüklənir...</div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <section class="section soft" id="portfolio">
-
-    <div class="container">
-
-      <div class="section-head">
-
-        <span class="eyebrow"><i></i> PORTFOLİO</span>
-
-        <h2>Bir az xəyal, çoxlu sevgi</h2>
-
-        <p>Hazırladığımız sehrli kitab nümunələri.</p>
-
-      </div>
-
-      <div class="portfolio-grid collapsed" id="portfolioGrid">
-
-        <div class="empty-note">Portfolio yüklənir...</div>
-
-      </div>
-
-      <div class="portfolio-toggle" id="portfolioToggle" style="display:none;">
-
-        <button type="button" class="portfolio-toggle-btn" id="portfolioToggleBtn">
-
-          <span id="toggleText">Hamısını göstər</span>
-
-          <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-
-        </button>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <section class="section order-section" id="order">
-
-    <div class="container order-grid">
-
-      <div class="order-copy">
-
-        <span class="eyebrow"><i></i> SİFARİŞ</span>
-
-        <h2>Hekayənizi birlikdə yaradaq.</h2>
-
-        <p>Formanı doldurun, komandamız sifarişin detalları ilə bağlı sizinlə əlaqə saxlasın.</p>
-
-        <ul class="order-points">
-
-          <li>
-
-            <svg viewBox="0 0 24 24"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
-
-            İstədiyiniz paketi seçin
-
-          </li>
-
-          <li>
-
-            <svg viewBox="0 0 24 24"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
-
-            Əlaqə məlumatlarınızı qeyd edin
-
-          </li>
-
-          <li>
-
-            <svg viewBox="0 0 24 24"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
-
-            Əlavə arzularınızı bizə yazın
-
-          </li>
-
-        </ul>
-
-        <div class="notice">*Məlumatlarınız yalnız müraciətinizi qəbul etmək və sifarişlə bağlı sizinlə əlaqə saxlamaq məqsədilə istifadə olunur.</div>
-
-      </div>
-
-      <form class="order-form" id="orderForm">
-
-        <div class="form-grid">
-
-          <div class="field">
-
-            <label for="parentName">Valideynin adı *</label>
-
-            <input id="parentName" name="parentName" required maxlength="100" placeholder="Adınız və soyadınız">
-
-          </div>
-
-          <div class="field">
-
-            <label for="phone">Əlaqə nömrəsi *</label>
-
-            <input id="phone" name="phone" required maxlength="30" placeholder="+994 XX XXX XX XX">
-
-          </div>
-
-          <div class="field">
-
-            <label for="childName">Uşağın adı *</label>
-
-            <input id="childName" name="childName" required maxlength="80" placeholder="Balacanın adı">
-
-          </div>
-
-          <div class="field">
-
-            <label for="childAge">Uşağın yaşı</label>
-
-            <input id="childAge" name="childAge" type="number" min="1" max="15" placeholder="Məs: 5">
-
-          </div>
-
-          <div class="field full">
-
-            <label for="packageSelect">Qiymət paketi *</label>
-
-            <select id="packageSelect" name="package" required>
-
-              <option value="">Paket seçin</option>
-
-              <option value="printed">Çap olunmuş kitab</option>
-
-              <option value="ebook">E-kitab (PDF)</option>
-
-            </select>
-
-          </div>
-
-          <div class="field full">
-
-            <label for="details">Uşağın sevimli personajları / maraqları</label>
-
-            <textarea id="details" name="details" maxlength="1500" placeholder="Məs: Dinozavrlar, kosmos, sevimli iti Bobbi..."></textarea>
-
-          </div>
-
-        </div>
-
-        <label class="form-foot">
-
-          <input type="checkbox" id="privacyConsent" required>
-
-          <span>Sifarişi göndərməklə <a href="#privacy" style="color:var(--purple);text-decoration:underline">Məxfilik siyasəti</a> və <a href="#terms" style="color:var(--purple);text-decoration:underline">Xidmət şərtləri</a> ilə tanış olduğumu təsdiqləyirəm. *</span>
-
-        </label>
-
-        <button class="btn" type="submit" id="submitOrder">Sifarişi göndər <span>→</span></button>
-
-      </form>
-
-    </div>
-
-  </section>
-
-
-
-  <section class="section" id="terms">
-
-    <div class="container">
-
-      <div class="section-head">
-
-        <span class="eyebrow"><i></i> HÜQUQİ MƏLUMAT</span>
-
-        <h2>Xidmət Şərtləri</h2>
-
-        <p>Sifariş göndərməzdən əvvəl əsas şərtlərlə tanış olun.</p>
-
-      </div>
-
-      <div class="legal-grid">
-
-        <aside class="legal-nav">
-
-          <strong>Bu səhifədə</strong>
-
-          <a href="#terms-1">1. Ümumi şərtlər</a>
-
-          <a href="#terms-2">2. Xidmətin məzmunu</a>
-
-          <a href="#terms-3">3. Sifariş prosesi</a>
-
-          <a href="#terms-4">4. İstifadəçinin məsuliyyəti</a>
-
-          <a href="#terms-5">5. Fotoşəkillər</a>
-
-          <a href="#terms-6">6. Dəyişikliklər</a>
-
-          <a href="#terms-7">7. Ödəniş</a>
-
-          <a href="#terms-8">8. Hazırlanma müddəti</a>
-
-          <a href="#terms-9">9. Ləğv və geri qaytarma</a>
-
-          <a href="#terms-10">10. Müəlliflik hüququ</a>
-
-        </aside>
-
-        <article class="legal-content">
-
-          <p><strong>Gunel's Story</strong> fərdi uşaq kitablarının hazırlanması və təqdim edilməsi üzrə xidmət göstərir.</p>
-
-          <h3 id="terms-1">1. Ümumi şərtlər</h3>
-
-          <p>Sifariş verməzdən əvvəl təqdim olunan məlumatların düzgünlüyünü yoxlamağınız xahiş olunur.</p>
-
-          <h3 id="terms-2">2. Xidmətin məzmunu</h3>
-
-          <p>                <b>Gunel's story</b> uşağın fərdi xüsusiyyətləri,
-
-                adı, maraqları və təqdim olunan məlumatlar
-
-                əsasında xüsusi hekayə və vizual materiallar
-
-                hazırlayır.
-
-          </p>
-
-          <h3 id="terms-3">3. Sifariş prosesi</h3>
-
-          <p>Sifarişin hazırlanması üçün istifadəçidən
-
-                tələb olunan məlumatların tam və düzgün
-
-                təqdim edilməsi vacibdir.
-
-          </p>
-
-          <h3 id="terms-4">4. İstifadəçinin məsuliyyəti</h3>
-
-          <p>                İstifadəçi sifariş zamanı təqdim etdiyi
-
-                məlumatların düzgünlüyünə və həmin
-
-                məlumatlardan istifadə etmək hüququna
-
-                malik olmasına görə <b>məsuliyyət</b> daşıyır.
-
-          </p>
-
-          <h3 id="terms-5">5. Fotoşəkillər və materiallar</h3>
-
-          <p>İstifadəçi tərəfindən təqdim olunan
-
-                fotoşəkillər və digər materiallar
-
-                sifarişin hazırlanması məqsədilə istifadə
-
-                edilir.
-
-          </p>
-
-          <h3 id="terms-6">6. Dəyişiklik və düzəlişlər</h3>
-
-          <p>Sifariş hazırlanarkən istifadəçi tərəfindən
-
-                təqdim olunan məlumatların dəyişdirilməsi
-
-                və ya düzəlişlərin edilməsi sifariş daxil 
-
-                olan vaxtdan <b>24 saat</b> müddətində mümkündür.
-
-          </p>
-
-          <h3 id="terms-7">7. Ödəniş</h3>
-
-          <p>Qiymətlər saytda göstərilən tariflərə uyğundur.</p>
-
-          <h3 id="terms-8">8. Hazırlanma müddəti</h3>
-
-          <p> Fərdi kitabın hazırlanma müddəti sifarişin
-
-              məzmunundan, layihənin həcmindən, hekayənin nəşr və dizayn üçün təqdim edildiyi üçüncü tərəflərin 
-
-              işlərindən və digər gözlənilməyən texniki işlərdən asılıdır.
-
-          </p>
-
-          <h3 id="terms-9">9. Sifarişin ləğvi və geri qaytarılması</h3>
-
-          <p>Fərdi hazırlanmış məhsullar xüsusi olaraq
-
-                konkret istifadəçi və uşaq için hazırlandığından
-
-                sifarişin ləğvi və ödənişin geri
-
-                qaytarılması <b>Gunel's story</b>nin Daxili xidmət siyasətinə 
-
-                uyğun həyata keçirilir. Sifarişin ləğvi prosesi <b>Gunel's story</b> 
-
-                tərəfindən olduğu zaman bu proses brendin Daxili xidmət siyasətinin 
-
-                tələblərinə uyğun təşkil olunur. 
-
-          </p>
-
-          <h3 id="terms-10">10. Müəlliflik və məzmun hüquqları</h3>
-
-          <p>  <b>Gunel's story</b> tərəfindən hazırlanmış
-
-                hekayə, dizayn, illüstrasiya və digər
-
-                yaradıcı materiallar müəlliflik
-
-                hüququ ilə qorunur. Hazırlanan fərdi kitabın
-
-                bütün müəlliflik hüququ <b>Gunel's story</b>ə məxsusdur.
-
-          </p>
-
-          <div class="info-box">Bu <b>Xidmət Şərtləri</b> gələcəkdə yenilənə və
-
-                dəyişdirilə bilər. Yenilənmiş versiya
-
-                bu səhifədə yayımlandığı tarixdən etibarən
-
-                qüvvəyə minir.
-
-          </div>
-
-        </article>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <section class="section soft" id="privacy">
-
-    <div class="container">
-
-      <div class="section-head">
-
-        <span class="eyebrow"><i></i> MƏXFİLİK</span>
-
-        <h2>Məxfilik Siyasəti</h2>
-
-        <p>Şəxsi məlumatların necə toplandığı və istifadə olunduğu haqqında.</p>
-
-      </div>
-
-      <div class="legal-grid">
-
-        <aside class="legal-nav">
-
-          <strong>Bu səhifədə</strong>
-
-          <a href="#privacy-1">1. Toplanan məlumatlar</a>
-
-          <a href="#privacy-2">2. İstifadə məqsədi</a>
-
-          <a href="#privacy-3">3. Saxlanma və təhlükəsizlik</a>
-
-          <a href="#privacy-4">4. Uşaqlara aid məlumatlar</a>
-
-          <a href="#privacy-5">5. Hüquqlarınız</a>
-
-          <a href="#privacy-6">6. Yenilənmə və əlaqə</a>
-
-        </aside>
-
-        <article class="legal-content">
-
-          <p>Bu Məxfilik Siyasəti Gunel's Story saytına müraciət edən şəxslərin təqdim etdiyi məlumatların işlənməsi qaydalarını açıqlayır.</p>
-
-          <h3 id="privacy-1">1. Toplana bilən məlumatlar</h3>
-
-          <p> Sifariş və xidmətlərin hazırlanması zamanı
-
-                sizdən müəyyən məlumatların təqdim edilməsi
-
-                tələb olunur.
-
-          </p>
-
-          <h3 id="privacy-2">2. Məlumatlardan istifadə</h3>
-
-          <p> Təqdim etdiyiniz məlumatlardan sifarişlərin hazırlanması və xidmətlərin
-
-                göstərilməsi məqsədilə istifadə olunur. Fərdi kitab hazırlanması zamanı istifadəçi
-
-                tərəfindən təqdim edilən fotoşəkillər yalnız
-
-                sifarişin hazırlanması məqsədilə istifadə olunur.
-
-
-
-          </p>
-
-          <h3 id="privacy-3">3. Saxlanma və təhlükəsizlik</h3>
-
-          <p> <b>Gunel's story</b> təqdim olunan məlumatların
-
-                icazəsiz istifadəsinin, yayılmasının və
-
-                itirilməsinin qarşısını almaq üçün
-
-                uyğun təhlükəsizlik tədbirlərindən istifadə
-
-                edir.
-
-          </p>
-
-          <h3 id="privacy-4">4. Uşaqlara aid məlumatlar</h3>
-
-          <p>  İstifadəçilər tərəfindən təqdim edilən
-
-                şəxsi məlumatlar kommersiya məqsədilə
-
-                satılmır və qanuni əsas olmadan üçüncü
-
-                şəxslərə təqdim edilmir.
-
-</p>
-
-          <h3 id="privacy-5">5. Hüquqlarınız</h3>
-
-          <p>  İstifadəçi öz məlumatları ilə bağlı məlumat
-
-                almaq, məlumatların düzəldilməsini və
-
-                mümkün olduğu hallarda silinməsini tələb
-
-                edə bilər.
-
-          </p>
-
-          <h3 id="privacy-6">6. Siyasətin yenilənməsi və əlaqə</h3>
-
-          <p>   <b>Gunel's story</b> gələcəkdə bu <b>Məxfilik
-
-                Siyasəti</b>nə dəyişikliklər edə bilər.
-
-
-
-               Əlaqə üçün səhifənin aşağısında yerləşən formadnı doldurub bzə göndərə bilərsiniz.
-
-          </p>
-
-          <div class="info-box">Yenilənmiş versiya bu səhifədə yayımlandığı tarixdən etibarən qüvvəyə minir.</div>
-
-        </article>
-
-      </div>
-
-    </div>
-
-  </section>
-
-</main>
-
-
-
-<footer class="footer">
-
-  <div class="container">
-
-    <div class="footer-grid">
-
-      <div>
-
-        <a class="brand" href="#home">
-
-          <img src="image/logo.png" alt="Gunel’s Story" class="brand-logo">
-
-          <span>Gunel’s Story<small>GÜNIŞ KİMİ PARLAYAN UŞAQLAR</small></span>
-
-        </a>
-
-        <p>Sevgi ilə yazılan hekayələr, günəş kimi parlayan uşaqlar üçün</p>
-
-      </div>
-
-      <div>
-
-        <h3>Səhifələr</h3>
-
-        <div class="footer-links">
-
-          <a href="#about">Haqqımızda</a>
-
-          <a href="#pricing">Qiymətlər</a>
-
-          <a href="#portfolio">Portfolio</a>
-
-          <a href="#order">Sifariş</a>
-
-        </div>
-
-      </div>
-
-      <div>
-
-        <h3>Hüquqi</h3>
-
-        <div class="footer-links">
-
-          <a href="#terms">Xidmət şərtləri</a>
-
-          <a href="#privacy">Məxfilik siyasəti</a>
-
-        </div>
-
-      </div>
-
-    </div>
-
-    <div class="copyright">
-
-      <span>© <span id="year"></span> Gunel’s Story. Bütün hüquqlar qorunur.</span>
-
-      <span>Kiçik xəyallara böyük sevgi ilə...</span>
-
-    </div>
-
-  </div>
-
-</footer>
-
-
-
-<div class="status" id="status" role="status"></div>
-
-
-
-<div class="notif-overlay" id="notifOverlay">
-
-  <div class="notif-card">
-
-    <button class="notif-close" id="notifClose">×</button>
-
-    <div style="font-size:1.8rem;margin-bottom:4px;">📢</div>
-
-    <div class="notif-title" id="notifTitle"></div>
-
-    <div class="notif-date" id="notifDate"></div>
-
-    <div class="notif-msg" id="notifMsg"></div>
-
-    <button class="btn notif-btn" id="notifOk">Başa düşdüm</button>
-
-  </div>
-
-</div>
-
-
-
-<div class="image-modal" id="imageModal">
-
-  <button class="modal-close-btn" id="modalCloseBtn">×</button>
-
-  <img src="" alt="" class="modal-image" id="modalImage">
-
-</div>
-
-
-
-<button class="sponsor-btn" id="openSponsor" title="Bizimlə əlaqə" aria-label="Əlaqə">
-
-  <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-
-    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-
-  </svg>
-
-</button>
-
-
-
-<div class="modal-overlay" id="sponsorModal">
-
-  <div class="modal-sheet">
-
-    <div class="modal-header">
-
-      <h3>Bizimlə əlaqə</h3>
-
-      <button class="close-x" id="closeSponsor">×</button>
-
-    </div>
-
-    <form id="sponsorForm">
-
-      <div class="field" style="margin-bottom:12px;">
-
-        <label>Adınız *</label>
-
-        <input id="sponsorName" required placeholder="Adınız və soyadınız">
-
-      </div>
-
-      <div class="field" style="margin-bottom:12px;">
-
-        <label>Əlaqə (telefon / email) *</label>
-
-        <input id="sponsorContact" required placeholder="+994... və ya email">
-
-      </div>
-
-      <div class="field" style="margin-bottom:16px;">
-
-        <label>Mesajınız *</label>
-
-        <textarea id="sponsorMessage" required rows="3" placeholder="Təklifinizi yazın..."></textarea>
-
-      </div>
-
-      <button class="btn" type="submit" style="width:100%;">Göndər</button>
-
-    </form>
-
-  </div>
-
-</div>
-
-
-
-<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
-
-<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
-
-
-
-<script>
-
-  const firebaseConfig = {
-
-    apiKey: "AIzaSyDWqLPM2X89vyqOYocw4KEBh65WKMutZOI",
-
-    authDomain: "gunelsstory-6d3a9.firebaseapp.com",
-
-    projectId: "gunelsstory-6d3a9",
-
-    storageBucket: "gunelsstory-6d3a9.firebasestorage.app",
-
-    messagingSenderId: "903174908342",
-
-    appId: "1:903174908342:web:f73871214550442e553917",
-
-    measurementId: "G-5Q48RSFFH9"
-
-  };
-
-
-
-  firebase.initializeApp(firebaseConfig);
-
-  const db = firebase.firestore();
-
-
-
-  const $ = (s, r = document) => r.querySelector(s);
-
-  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-
-
-  const flameSvg = `<svg viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>`;
-
-  const bookIcon = `<svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5Z"/><path d="M8 7h8"/><path d="M8 11h8"/></svg>`;
-
-  const pdfIcon = `<svg viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="M10 12h4"/><path d="M10 16h4"/></svg>`;
-
-
-
-  let statusTimer;
-
-  function notify(msg, type = '') {
-
-    const el = $('#status');
-
-    el.textContent = msg;
-
-    el.className = 'status show ' + type;
-
-    clearTimeout(statusTimer);
-
-    statusTimer = setTimeout(() => el.className = 'status', 4500);
-
-  }
-
-
-
-  $('#menuToggle').addEventListener('click', () => $('#navlinks').classList.toggle('open'));
-
-  $('#navlinks').addEventListener('click', e => { if (e.target.closest('a')) $('#navlinks').classList.remove('open'); });
-
-  $('#year').textContent = new Date().getFullYear();
-
-
-
-  function renderPricing(data) {
-
-    const grid = $('#priceGrid');
-
-    if (!data) {
-
-      grid.innerHTML = `<div class="empty-note">Qiymət məlumatı tapılmadı</div>`;
-
-      return;
-
-    }
-
-    const printedActive = data.printedIsActive || false;
-
-    const ebookActive = data.ebookIsActive || false;
-
-    const printedBase = data.printedBasePrice ?? 80;
-
-    const printedSale = data.printedSalePrice ?? 80;
-
-    const printedTitle = data.printedCampaignTitle || '';
-
-    const printedPercent = data.printedDiscountPercent || 0;
-
-    const ebookBase = data.ebookBasePrice ?? 25;
-
-    const ebookSale = data.ebookSalePrice ?? 25;
-
-    const ebookTitle = data.ebookCampaignTitle || '';
-
-    const ebookPercent = data.ebookDiscountPercent || 0;
-
-
-
-    const printedOnSale = printedActive && printedSale < printedBase;
-
-    const ebookOnSale = ebookActive && ebookSale < ebookBase;
-
-
-
-    grid.innerHTML = `
-
-      <article class="price-card featured ${printedOnSale ? 'on-sale' : ''}">
-
-        ${printedOnSale ? `<div class="discount-corner">−${printedPercent}%</div>` : ''}
-
-        <span class="popular">Ən çox seçilən</span>
-
-        <div class="price-icon">${bookIcon}</div>
-
-        <h3>Çap olunmuş kitab</h3>
-
-        <p>Premium kağız, HD rənglər və hədiyyə qablaşdırması ilə.</p>
-
-        ${printedOnSale ? `
-
-          <div class="campaign-title">${flameSvg}${esc(printedTitle)}</div>
-
-          <div class="price has-discount"><span class="old-price">${printedBase} ₼</span>${printedSale} <small>AZN</small></div>
-
-        ` : `<div class="price">${printedBase} <small>AZN</small></div>`}
-
-        <ul>
-
-          <li>Fərdi hekayə</li>
-
-          <li>Uşağın şəkli ilə dizayn</li>
-
-          <li>Premium keyfiyyətli çap</li>
-
-          <li>Hədiyyə qablaşdırması</li>
-
-        </ul>
-
-        <button class="btn choose-package" data-package="printed">Bu paketi seç</button>
-
-      </article>
-
-      <article class="price-card ${ebookOnSale ? 'on-sale' : ''}">
-
-        ${ebookOnSale ? `<div class="discount-corner">−${ebookPercent}%</div>` : ''}
-
-        <div class="price-icon">${pdfIcon}</div>
-
-        <h3>E-kitab (PDF)</h3>
-
-        <p>Rəqəmsal formatda dərhal əldə edin.</p>
-
-        ${ebookOnSale ? `
-
-          <div class="campaign-title">${flameSvg}${esc(ebookTitle)}</div>
-
-          <div class="price has-discount"><span class="old-price">${ebookBase} ₼</span>${ebookSale} <small>AZN</small></div>
-
-        ` : `<div class="price">${ebookBase} <small>AZN</small></div>`}
-
-        <ul>
-
-          <li>Fərdi hekayə</li>
-
-          <li>Uşağın şəkli ilə dizayn</li>
-
-          <li>PDF format</li>
-
-          <li>Dərhal yükləmə</li>
-
-        </ul>
-
-        <button class="btn outline choose-package" data-package="ebook">Bu paketi seç</button>
-
-      </article>
-
-    `;
-
-  }
-
-
-
-  db.collection('adminConfig').doc('pricing').onSnapshot(doc => {
-
-    renderPricing(doc.exists ? doc.data() : null);
-
-  }, err => {
-
-    console.error('Pricing error:', err);
-
-    $('#priceGrid').innerHTML = `<div class="empty-note">Qiymətlər yüklənə bilmədi</div>`;
-
-  });
-
-
-
-  function createPortfolioCard(item) {
-
-    const title = item.title || 'Adsız kitab';
-
-    const author = item.author || 'Psixoloq Günel Mahmudqızı';
-
-    const img = item.imageUrl || '';
-
-    return `
-
-      <article class="work-card">
-
-        <div class="work-art">
-
-          ${img ? `<img src="${esc(img)}" alt="${esc(title)}" loading="lazy">` : `<div style="font-size:40px;">📖</div>`}
-
-          ${img ? `
-
-            <button type="button" class="view-btn" data-image="${esc(img)}" data-title="${esc(title)}" aria-label="Şəklə bax">
-
-              <svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-
-            </button>
-
-          ` : ''}
-
-        </div>
-
-        <div class="work-meta">
-
-          <small>${esc(author)}</small>
-
-          <h3>${esc(title)}</h3>
-
-        </div>
-
-      </article>
-
-    `;
-
-  }
-
-
-
-  let portfolioExpanded = false;
-
-
-
-  db.collection('portfolio').orderBy('createdAt', 'desc').onSnapshot(snap => {
-
-    const grid = $('#portfolioGrid');
-
-    const toggleWrap = $('#portfolioToggle');
-
-    const toggleBtn = $('#portfolioToggleBtn');
-
-    const toggleText = $('#toggleText');
-
-
-
-    if (snap.empty) {
-
-      grid.innerHTML = `<div class="empty-note">Hələ portfolio nümunəsi yoxdur</div>`;
-
-      toggleWrap.style.display = 'none';
-
-      return;
-
-    }
-
-
-
-    let html = '';
-
-    snap.forEach(doc => html += createPortfolioCard(doc.data()));
-
-    grid.innerHTML = html;
-
-
-
-    if (snap.size > 2) {
-      toggleWrap.style.display = 'flex';
-      grid.classList.toggle('collapsed', !portfolioExpanded);
-      toggleBtn.classList.toggle('open', portfolioExpanded);
-      toggleText.textContent = portfolioExpanded ? 'Daha az göstər' : 'Hamısını göstər';
-    } else {
-      toggleWrap.style.display = 'none';
-      grid.classList.remove('collapsed');
-      toggleBtn.classList.remove('open');
-      portfolioExpanded = false;
-    }
-
-  }, err => {
-
-    console.error('Portfolio error:', err);
-
-    $('#portfolioGrid').innerHTML = `<div class="empty-note">Portfolio yüklənə bilmədi</div>`;
-
-  });
-
-
-
-  document.getElementById('portfolioToggleBtn').addEventListener('click', function() {
-
-    const grid = $('#portfolioGrid');
-
-    const toggleText = $('#toggleText');
-
-    portfolioExpanded = !portfolioExpanded;
-
-    if (portfolioExpanded) {
-
-      grid.classList.remove('collapsed');
-
-      this.classList.add('open');
-
-      toggleText.textContent = 'Daha az göstər';
-
-    } else {
-
-      grid.classList.add('collapsed');
-
-      this.classList.remove('open');
-
-      toggleText.textContent = 'Hamısını göstər';
-
-      document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth', block: 'start' });
-
-    }
-
-  });
-
-
-
-  const imageModal = $('#imageModal');
-
-  const modalImage = $('#modalImage');
-
-  const modalCloseBtn = $('#modalCloseBtn');
-
-
-
-  function openImageModal(url, title) {
-
-    if (!url) return;
-
-    modalImage.src = url;
-
-    modalImage.alt = title || 'Kitab';
-
-    imageModal.classList.add('active');
-
-    document.body.style.overflow = 'hidden';
-
-  }
-
-  function closeImageModal() {
-
-    imageModal.classList.remove('active');
-
-    document.body.style.overflow = '';
-
-    setTimeout(() => {
-
-      if (!imageModal.classList.contains('active')) {
-
-        modalImage.src = '';
-
-        modalImage.alt = '';
-
-      }
-
-    }, 300);
-
-  }
-
-
-
-  document.addEventListener('click', e => {
-
-    const btn = e.target.closest('.view-btn');
-
-    if (btn) {
-
-      e.preventDefault();
-
-      e.stopPropagation();
-
-      openImageModal(btn.dataset.image, btn.dataset.title);
-
-    }
-
-  });
-
-  modalCloseBtn.addEventListener('click', closeImageModal);
-
-  imageModal.addEventListener('click', e => { if (e.target === imageModal) closeImageModal(); });
-
-  document.addEventListener('keydown', e => {
-
-    if (e.key === 'Escape' && imageModal.classList.contains('active')) closeImageModal();
-
-  });
-
-
-
-  document.addEventListener('click', e => {
-
-    const btn = e.target.closest('.choose-package');
-
-    if (btn) {
-
-      $('#packageSelect').value = btn.dataset.package;
-
-      $('#order').scrollIntoView({ behavior: 'smooth' });
-
-      $('#parentName').focus({ preventScroll: true });
-
-    }
-
-  });
-
-
-
-  $('#orderForm').addEventListener('submit', async e => {
-
-    e.preventDefault();
-
-    const form = e.currentTarget;
-
-    if (!form.reportValidity()) return;
-
-    const data = Object.fromEntries(new FormData(form).entries());
-
-    const btn = $('#submitOrder');
-
-    btn.disabled = true;
-
-    btn.textContent = 'Göndərilir...';
-
-    try {
-
-      await db.collection('orders').add({
-
-        parentName: data.parentName.trim(),
-
-        parentPhone: data.phone.trim(),
-
-        childName: data.childName.trim(),
-
-        childAge: data.childAge ? Number(data.childAge) : null,
-
-        childInterests: data.details ? data.details.trim() : '',
-
-        package: data.package,
-
-        isViewed: false,
-
-        createdAt: firebase.firestore.FieldValue.serverTimestamp()
-
-      });
-
-      form.reset();
-
-      notify('Sifariş müraciətiniz uğurla göndərildi! Tezliklə sizinlə əlaqə saxlayacağıq.', 'success');
-
-    } catch (err) {
-
-      console.error(err);
-
-      notify('Xəta baş verdi. Zəhmət olmasa yenidən cəhd edin.', 'error');
-
-    } finally {
-
-      btn.disabled = false;
-
-      btn.innerHTML = 'Sifarişi göndər <span>→</span>';
-
-    }
-
-  });
-
-
-
-  $('#openSponsor').addEventListener('click', () => $('#sponsorModal').classList.add('active'));
-
-  $('#closeSponsor').addEventListener('click', () => $('#sponsorModal').classList.remove('active'));
-
-  $('#sponsorModal').addEventListener('click', e => { if (e.target === $('#sponsorModal')) $('#sponsorModal').classList.remove('active'); });
-
-
-
-  $('#sponsorForm').addEventListener('submit', async e => {
-
-    e.preventDefault();
-
-    const name = $('#sponsorName').value.trim();
-
-    const contact = $('#sponsorContact').value.trim();
-
-    const message = $('#sponsorMessage').value.trim();
-
-    if (!name || !contact || !message) return;
-
-    try {
-
-      const ticketId = 'TKT-' + Math.floor(1000 + Math.random() * 9000);
-
-      await db.collection('sponsorships').add({
-
-        name, contact, message, ticketId,
-
-        isViewed: false,
-
-        createdAt: firebase.firestore.FieldValue.serverTimestamp()
-
-      });
-
-      $('#sponsorForm').reset();
-
-      $('#sponsorModal').classList.remove('active');
-
-      notify('Təklifiniz uğurla göndərildi. Təşəkkür edirik!', 'success');
-
-    } catch (err) {
-
-      console.error(err);
-
-      notify('Xəta baş verdi.', 'error');
-
-    }
-
-  });
-
-
-
-  let shownNotifIds = JSON.parse(localStorage.getItem('shownNotifs') || '[]');
-
-
-
-  function showNotification(data, id) {
-
-    if (shownNotifIds.includes(id)) return;
-
-    $('#notifTitle').textContent = data.title || 'Bildiriş';
-
-    $('#notifMsg').textContent = data.message || '';
-
-    let dateStr = '';
-
-    if (data.createdAt && data.createdAt.toDate) {
-
-      const date = data.createdAt.toDate();
-
-      dateStr = date.toLocaleDateString('az-AZ', { day: '2-digit', month: 'long', year: 'numeric' });
-
-    }
-
-    $('#notifDate').textContent = dateStr;
-
-    $('#notifOverlay').classList.add('active');
-
-
-
-    const close = () => {
-
-      $('#notifOverlay').classList.remove('active');
-
-      if (!shownNotifIds.includes(id)) {
-
-        shownNotifIds.push(id);
-
-        localStorage.setItem('shownNotifs', JSON.stringify(shownNotifIds.slice(-30)));
-
-      }
-
-    };
-
-    $('#notifClose').onclick = close;
-
-    $('#notifOk').onclick = close;
-
-    $('#notifOverlay').onclick = (e) => { if (e.target === $('#notifOverlay')) close(); };
-
-  }
-
-
-
-  db.collection('notifications').where('isActive', '==', true).get()
-
-    .then(snap => {
-
-      if (snap.empty) return;
-
-      let latest = null, latestId = null, latestTime = 0;
-
-      snap.forEach(doc => {
-
-        const data = doc.data();
-
-        const time = data.createdAt && data.createdAt.toMillis ? data.createdAt.toMillis() : 0;
-
-        if (time >= latestTime) { latestTime = time; latest = data; latestId = doc.id; }
-
-      });
-
-      if (latest && latestId) setTimeout(() => showNotification(latest, latestId), 1200);
-
-    })
-
-    .catch(err => console.error('Bildiriş yüklənmədi:', err));
-
-
-
-  db.collection('notifications').where('isActive', '==', true)
-
-    .onSnapshot(snap => {
-
-      snap.docChanges().forEach(change => {
-
-        if (change.type === 'added' || change.type === 'modified') {
-
-          const data = change.doc.data();
-
-          if (data.isActive) showNotification(data, change.doc.id);
-
+    <!-- FIREBASE & PDF -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyDWqLPM2X89vyqOYocw4KEBh65WKMutZOI",
+            authDomain: "gunelsstory-6d3a9.firebaseapp.com",
+            projectId: "gunelsstory-6d3a9",
+            storageBucket: "gunelsstory-6d3a9.firebasestorage.app",
+            messagingSenderId: "903174908342",
+            appId: "1:903174908342:web:f73871214550442e553917",
+            measurementId: "G-5Q48RSFFH9"
+        };
+
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+
+        function toggleThemeMode() {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            localStorage.setItem("adminThemeMode", isDark ? "dark" : "light");
+            document.getElementById("moonIcon").style.display = isDark ? "none" : "block";
+            document.getElementById("sunIcon").style.display = isDark ? "block" : "none";
         }
 
-      });
+        const ADMIN_ACCOUNTS = {
+            "gunel": { password: "123", name: "Günel" },
+            "ramin": { password: "123", name: "Ramin" }
+        };
 
-    }, err => console.log('Realtime bildiriş:', err.message));
+        function handleAdminLogin() {
+            const uInput = document.getElementById("loginUsername").value.trim().toLowerCase();
+            const pInput = document.getElementById("loginPassword").value.trim();
+            const err = document.getElementById("loginErrorMsg");
+            const btn = document.getElementById("loginSubmitBtn");
 
-</script>
+            err.style.display = "none";
+            if (ADMIN_ACCOUNTS[uInput] && ADMIN_ACCOUNTS[uInput].password === pInput) {
+                const displayName = ADMIN_ACCOUNTS[uInput].name;
+                localStorage.setItem("adminLoggedIn", "true");
+                localStorage.setItem("adminDisplayName", displayName);
+                initAdminSession(displayName);
+                return;
+            }
 
+            btn.disabled = true;
+            btn.innerText = "Yoxlanılır...";
+            db.collection("adminConfig").doc("credentials").get()
+                .then(doc => {
+                    if (doc.exists) {
+                        const data = doc.data();
+                        if (data.username === uInput && data.password === pInput) {
+                            const displayName = uInput === "ramin" ? "Ramin" : "Günel";
+                            localStorage.setItem("adminLoggedIn", "true");
+                            localStorage.setItem("adminDisplayName", displayName);
+                            initAdminSession(displayName);
+                            return;
+                        }
+                    }
+                    throw new Error("İstifadəçi adı və ya şifrə yanlışdır!");
+                })
+                .catch(e => { err.innerText = e.message; err.style.display = "block"; })
+                .finally(() => { btn.disabled = false; btn.innerText = "Daxil Ol"; });
+        }
+
+        function initAdminSession(name) {
+            document.getElementById("loginScreen").style.display = "none";
+            document.getElementById("mobileWelcomeText").innerText = `Salam, xoş gəlmisən ${name}`;
+            document.getElementById("sidebarAdminUser").innerText = `İstifadəçi: ${name}`;
+            startListeningContracts();
+            listenOrders();
+            listenPortfolio();
+            listenNotifications();
+            listenCodes();
+            listenPricingSettings();
+        }
+
+        function handleAdminLogout() {
+            if (confirm("Hesabdan çıxmaq istəyirsiniz?")) {
+                localStorage.removeItem("adminLoggedIn");
+                localStorage.removeItem("adminDisplayName");
+                location.reload();
+            }
+        }
+
+        const openCardsSet = new Set();
+        let waitingOrdersCount = 0;
+        let waitingRequestsCount = 0;
+
+        function refreshBellBadge() {
+            const total = waitingOrdersCount + waitingRequestsCount;
+            const bellBtn = document.getElementById("bellBtn");
+            const totalBadge = document.getElementById("totalBadge");
+            if (total > 0) {
+                bellBtn.classList.add("has-alerts");
+                totalBadge.style.display = "flex";
+                totalBadge.innerText = total;
+            } else {
+                bellBtn.classList.remove("has-alerts");
+                totalBadge.style.display = "none";
+            }
+        }
+
+        function formatFullDateTime(timestamp) {
+            if (!timestamp) return "Gözlənilir";
+            let date = timestamp.toDate ? timestamp.toDate() : new Date(timestamp);
+            if (isNaN(date.getTime())) return "Gözlənilir";
+            return `${String(date.getDate()).padStart(2, '0')}.${String(date.getMonth() + 1).padStart(2, '0')}.${date.getFullYear()} ${String(date.getHours()).padStart(2, '0')}:${String(date.getMinutes()).padStart(2, '0')}`;
+        }
+
+        const tabTitles = {
+            'orders': 'Sifarişlər İdarəetməsi',
+            'requests': 'Sponsorluq və Müraciətlər',
+            'portfolio': 'Portfolio İdarəetmə',
+            'notifications': 'Qiymət və Kampaniyalar',
+            'ebook': 'E-Kitab Kodları'
+        };
+
+        function switchNavTab(tabName, btn) {
+            document.querySelectorAll('.nav-item').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.mobile-nav-item').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.tab-view').forEach(v => v.classList.remove('active'));
+            
+            document.querySelectorAll(`[onclick*="${tabName}"]`).forEach(b => b.classList.add('active'));
+            document.getElementById(tabName + 'Tab').classList.add('active');
+            document.getElementById('pageMainTitle').innerText = tabTitles[tabName] || 'Admin Panel';
+        }
+
+        function toggleAccordionById(cardId) {
+            const card = document.getElementById(cardId);
+            if (!card) return;
+            card.classList.toggle('open');
+            if (card.classList.contains('open')) openCardsSet.add(cardId);
+            else openCardsSet.delete(cardId);
+        }
+
+        function toggleBlurField(elementId) {
+            const el = document.getElementById(elementId);
+            if (el) { el.classList.toggle('blurred-text'); el.classList.toggle('unblurred-text'); }
+        }
+
+        function openFullscreenImage(url, title) {
+            const viewer = document.getElementById('fullscreenViewer');
+            document.getElementById('fullscreenImgElement').src = url;
+            document.getElementById('fullscreenImgCaption').innerText = title || '';
+            viewer.classList.add('active');
+        }
+
+        function closeFullscreenImage() { document.getElementById('fullscreenViewer').classList.remove('active'); }
+        function closeSheet(id) { document.getElementById(id).classList.remove('active'); }
+
+        function formatNoticeText(tag) {
+            const ta = document.getElementById('noticeMessageInput');
+            const start = ta.selectionStart;
+            const end = ta.selectionEnd;
+            const selectedText = ta.value.substring(start, end);
+            const replacement = `<${tag}>${selectedText}</${tag}>`;
+            ta.setRangeText(replacement, start, end, 'select');
+            ta.focus();
+        }
+
+        function insertNoticeLink() {
+            const ta = document.getElementById('noticeMessageInput');
+            const start = ta.selectionStart;
+            const end = ta.selectionEnd;
+            const selectedText = ta.value.substring(start, end) || "Link mətni";
+            const url = prompt("Link ünvanını (URL) daxil edin:", "https://");
+            if (!url) return;
+            const replacement = `<a href="${url}" target="_blank">${selectedText}</a>`;
+            ta.setRangeText(replacement, start, end, 'select');
+            ta.focus();
+        }
+
+        // 1. SİFARİŞLƏR
+        function listenOrders() {
+            const container = document.getElementById('ordersListContainer');
+            db.collection("orders").orderBy("createdAt", "desc").onSnapshot(snapshot => {
+                waitingOrdersCount = 0;
+                if (snapshot.empty) { container.innerHTML = `<p style="color: var(--text-muted);">Hələ heç bir sifariş yoxdur.</p>`; refreshBellBadge(); return; }
+                container.innerHTML = "";
+                snapshot.forEach(doc => {
+                    const data = doc.data(); const id = doc.id; const cardDomId = `order-${id}`;
+                    const isViewed = data.isViewed || false; if (!isViewed) waitingOrdersCount++;
+                    const parent = data.parentName || "Valideyn yoxdur"; const child = data.childName || "Qeyd yoxdur";
+                    const age = data.childAge ? `${data.childAge} yaş` : "-"; const phone = data.parentPhone || "";
+                    const interests = data.childInterests || "-"; const dateStr = formatFullDateTime(data.createdAt);
+                    const waLink = phone ? `https://wa.me/${phone.replace(/\D/g, "").replace(/^0/, "994")}` : "#";
+
+                    const card = document.createElement('div');
+                    card.id = cardDomId; card.className = `lux-card ${openCardsSet.has(cardDomId) ? 'open' : ''}`;
+                    card.innerHTML = `
+                        <div class="card-header-bar" onclick="toggleAccordionById('${cardDomId}')">
+                            <div class="card-header-left"><span class="card-title-text">${parent}</span></div>
+                            <div class="card-header-right">
+                                <span class="status-pill ${isViewed ? 'viewed' : 'waiting'}">${isViewed ? '✓ Baxıldı' : '• Gözləyir'}</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                            </div>
+                        </div>
+                        <div class="card-body-content">
+                            <div class="meta-grid">
+                                <div class="meta-item"><span class="meta-label">Valideyn:</span><span class="meta-val">${parent}</span></div>
+                                <div class="meta-item">
+                                    <span class="meta-label">Əlaqə:</span>
+                                    <div class="contact-inline-wrap">
+                                        <span class="meta-val blurred-text" id="phone-${id}">${phone || 'Yoxdur'}</span>
+                                        ${phone ? `<a href="${waLink}" target="_blank" class="contact-icon-btn btn-whatsapp-icon" title="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>` : ''}
+                                        <button type="button" class="contact-icon-btn btn-eye-icon" onclick="event.stopPropagation(); toggleBlurField('phone-${id}')"><svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg></button>
+                                    </div>
+                                </div>
+                                <div class="meta-item"><span class="meta-label">Uşaq:</span><span class="meta-val">${child} (${age})</span></div>
+                                <div class="meta-item"><span class="meta-label">Maraq:</span><span class="meta-val">${interests}</span></div>
+                                <div class="meta-item"><span class="meta-label">Tarix:</span><span class="meta-val">${dateStr}</span></div>
+                            </div>
+                            <div class="card-actions-row">
+                                <button type="button" class="action-chip chip-delete" onclick="event.stopPropagation(); deleteOrder('${id}')">Sil</button>
+                                <button type="button" class="action-chip chip-status-toggle ${isViewed ? 'checked' : ''}" onclick="event.stopPropagation(); toggleStatusOrder('${id}', ${isViewed}, '${cardDomId}')">${isViewed ? '✓ Baxıldı' : '• Gözləyir'}</button>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+                refreshBellBadge();
+            });
+        }
+
+        function toggleStatusOrder(id, status, cardDomId) {
+            openCardsSet.add(cardDomId);
+            db.collection("orders").doc(id).update({ isViewed: !status });
+        }
+
+        function deleteOrder(id) {
+            if (confirm("Bu sifarişi silmək istəyirsiniz?")) {
+                db.collection("orders").doc(id).delete().catch(err => alert("Silmə xətası: " + err.message));
+            }
+        }
+
+        // 2. MÜRACİƏTLƏR VƏ MÜqavilə
+        let existingContractsMap = new Map();
+        function startListeningContracts() {
+            db.collection("contractsHistory").onSnapshot(snapshot => {
+                existingContractsMap.clear();
+                snapshot.forEach(doc => {
+                    const data = doc.data();
+                    if (data.ticketId) { existingContractsMap.set(data.ticketId, data); }
+                });
+                listenRequests();
+            });
+        }
+
+        function listenRequests() {
+            const container = document.getElementById('requestsListContainer');
+            db.collection("sponsorships").orderBy("createdAt", "desc").onSnapshot(snapshot => {
+                waitingRequestsCount = 0;
+                if (snapshot.empty) { container.innerHTML = `<p style="color: var(--text-muted);">Müraciət tapılmadı.</p>`; refreshBellBadge(); return; }
+                container.innerHTML = "";
+                snapshot.forEach(doc => {
+                    const data = doc.data(); const id = doc.id; const cardDomId = `req-${id}`;
+                    const ticketId = data.ticketId || "TKT-0000"; const isViewed = data.isViewed || false;
+                    if (!isViewed) waitingRequestsCount++;
+                    const name = data.name || "Ad yoxdur"; const contact = data.contact || "-";
+                    const message = data.message || "-"; const dateStr = formatFullDateTime(data.createdAt);
+                    const hasContract = existingContractsMap.has(ticketId);
+
+                    const card = document.createElement('div');
+                    card.id = cardDomId; card.className = `lux-card ${openCardsSet.has(cardDomId) ? 'open' : ''}`;
+                    card.innerHTML = `
+                        <div class="card-header-bar" onclick="toggleAccordionById('${cardDomId}')">
+                            <div class="card-header-left">
+                                <span class="ticket-tag">${ticketId}</span>
+                                <span class="card-title-text">${name}</span>
+                            </div>
+                            <div class="card-header-right">
+                                <span class="status-pill ${isViewed ? 'viewed' : 'waiting'}">${isViewed ? '✓ Cavablandı' : '• Gözləyir'}</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                            </div>
+                        </div>
+                        <div class="card-body-content">
+                            <div class="meta-grid">
+                                <div class="meta-item">
+                                    <span class="meta-label">Əlaqə:</span>
+                                    <div class="contact-inline-wrap">
+                                        <span class="meta-val blurred-text" id="req-contact-${id}">${contact}</span>
+                                        <button type="button" class="contact-icon-btn btn-eye-icon" title="Göstər / Gizlət" onclick="event.stopPropagation(); toggleBlurField('req-contact-${id}')">
+                                            <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="meta-item"><span class="meta-label">Tarix:</span><span class="meta-val">${dateStr}</span></div>
+                            </div>
+                            <div class="notice-content-box">${message}</div>
+                            <div class="card-actions-row">
+                                <button type="button" class="action-chip ${hasContract ? 'chip-contract-view' : 'chip-contract-create'}" onclick="event.stopPropagation(); handleContractAction('${escapeHtml(name).replace(/'/g, "\\'")}', '${escapeHtml(contact).replace(/'/g, "\\'")}', '${ticketId}', '${dateStr}')">${hasContract ? '✓ Müqaviləyə Bax' : 'Müqavilə Yarat'}</button>
+                                <div style="display:flex; gap:6px;">
+                                    <button type="button" class="action-chip chip-delete" onclick="event.stopPropagation(); deleteRequest('${id}')">Sil</button>
+                                    <button type="button" class="action-chip chip-status-toggle ${isViewed ? 'checked' : ''}" onclick="event.stopPropagation(); toggleReqStatus('${id}', ${isViewed}, '${cardDomId}')">${isViewed ? '✓ Cavablandı' : '• Gözləyir'}</button>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+                refreshBellBadge();
+            });
+        }
+
+        function toggleReqStatus(id, status, cardDomId) {
+            openCardsSet.add(cardDomId);
+            db.collection("sponsorships").doc(id).update({ isViewed: !status });
+        }
+
+        function deleteRequest(id) {
+            if (confirm("Bu müraciəti silmək istəyirsiniz?")) {
+                db.collection("sponsorships").doc(id).delete().catch(err => alert("Silmə xətası: " + err.message));
+            }
+        }
+
+        function handleContractAction(name, contact, ticketId, dateStr) {
+            if (!existingContractsMap.has(ticketId)) {
+                db.collection("contractsHistory").add({
+                    ticketId: ticketId, name: name, contact: contact, createdAt: firebase.firestore.FieldValue.serverTimestamp()
+                }).then(() => { 
+                    existingContractsMap.set(ticketId, { name, contact }); 
+                }).catch(err => console.log("Müqavilə qeyd xətası:", err));
+            }
+            showContractModal(name, contact, ticketId, dateStr);
+        }
+
+        function showContractModal(name, contact, ticketId, dateStr) {
+            document.getElementById('contractSheetTitle').innerText = `Müqavilə № ${ticketId}`;
+            const render = document.getElementById('contractRenderContent');
+            render.innerHTML = `
+                <div id="pdfPrintable" style="padding: 10px 14px; font-family: 'Times New Roman', Times, serif; color: #111; line-height: 1.38; font-size: 0.86rem; background: #fff; width: 100%; box-sizing: border-box;">
+                    <h2 style="text-align: center; margin: 0 0 4px 0; text-transform: uppercase; letter-spacing: 0.8px; font-size: 1.05rem; color: #0F172A;">MÜQAVİLƏ № ${escapeHtml(ticketId)}</h2>
+                    <div style="display: flex; justify-content: space-between; font-size: 0.82rem; color: #475569; margin-bottom: 12px; border-bottom: 1.5px solid #0F172A; padding-bottom: 4px;">
+                        <span>Naxçıvan şəhəri</span>
+                        <span>Tarix: ${escapeHtml(dateStr)}</span>
+                    </div>
+
+                    <div style="margin-bottom: 8px; text-align: justify;">
+                        <p style="margin: 0;">Bir tərəfdən <b>"Gunel's Story"</b> fərdi uşaq hekayəsi kitabları layihəsinin təsisçisi və rəhbəri <b>Günel Əbilova</b> (bundan sonra "Təşkilatçı" adlandırılacaq), digər tərəfdən isə layihəyə dəstək göstərən <span style="display:inline-block; border-bottom: 1px solid #111; min-width: 140px; text-align: center;"><b>${escapeHtml(name || '')}</b></span> (bundan sonra "Sponsor" adlandırılacaq) aşağıdakı şərtlərlə bu müqaviləni bağlayırlar:</p>
+                    </div>
+
+                    <div style="margin-bottom: 8px; text-align: justify;">
+                        <div style="text-align: center; font-weight: bold; text-transform: uppercase; margin: 6px 0 2px 0; font-size: 0.84rem;">1. MÜQAVİLƏNİN PREDMETİ</div>
+                        <p style="margin: 0;">1.1. Bu müqavilə "Gunel's Story" layihəsi çərçivəsində uşaqların maarifləndirilməsi, fərdi nağıl kitablarının hazırlanması və təqdimatı prosesində tərəflər arasındakı maliyyə təşkilati əməkdaşlıq münasibətlərini tənzimləyir.<br>
+                        1.2. Sponsor layihəyə, başladılmış aksiya çərçivəsində maliyyə dəstəyi göstərməyi, Təşkilatçı isə müqabilində sponsorun razılığı ilə adının layihə materiallarında təbliğ olunmasını öhdəsinə götürür.</p>
+                    </div>
+
+                    <div style="margin-bottom: 8px; text-align: justify;">
+                        <div style="text-align: center; font-weight: bold; text-transform: uppercase; margin: 6px 0 2px 0; font-size: 0.84rem;">2. TƏRƏFLƏRİN HÜQUQ VƏ VƏZİFƏLƏRİ</div>
+                        <p style="margin: 0;"><b>2.1. Təşkilatçının vəzifələri:</b> Layihənin vaxtında və keyfiyyətli icrasını təmin etmək; Sponsorun adını razılaşdırılmış formatda təqdimatlarda və sosial media hesablarında işıqlandırmaq.<br>
+                        <b>2.2. Sponsorun vəzifələri:</b> Razılaşdırılmış dəstəyi vaxtında təmin etmək; Layihənin imicinə zərər vura biləcək hərəkətlərdən çəkinmək.</p>
+                    </div>
+
+                    <div style="margin-bottom: 8px; text-align: justify;">
+                        <div style="text-align: center; font-weight: bold; text-transform: uppercase; margin: 6px 0 2px 0; font-size: 0.84rem;">3. MALİYYƏ DƏSTƏYİ</div>
+                        <p style="margin: 0;">3.1. Dəstəkçi bu aksiyaya könüllü olaraq 80.0 AZN (bir səksən manat sıfır qəpik) məbləğində vəsaitlə qatılır (Bu məbləğə 1 ədəd fərdi kitabın xərcləri qarşılanır).<br>
+                        3.2. Vəsait Təşkilatçının razılaşdırılmış kart hesabına köçürülür.<br>
+                        3.3. Ayrılan məbləğ sırf kitabların hazırlanması və uşaqlara çatdırılması üçün istifadə olunur, kitablar təhvil verildikdə dəstəkçiyə foto təsdiq göndərilir.</p>
+                    </div>
+                    
+                    <div style="margin-bottom: 8px; text-align: justify;">
+                        <div style="text-align: center; font-weight: bold; text-transform: uppercase; margin: 6px 0 2px 0; font-size: 0.84rem;">4. MÜDDƏT VƏ XİTAM</div>
+                        <p style="margin: 0;">4.1. Bu müqavilə tərəflər tərəfindən təsdiq edildiyi andan qüvvəyə minir və layihə çərçivəsindəki tədbirlər başa çatanadək qüvvədədir.<br>
+                        4.2. Müqavilə tərəflərin qarşılıqlı yazılı razılığı ilə vaxtından əvvəl ləğv edilə bilər.</p>
+                    </div>
+
+                    <div style="margin-bottom: 8px; text-align: justify;">
+                        <div style="text-align: center; font-weight: bold; text-transform: uppercase; margin: 6px 0 2px 0; font-size: 0.84rem;">5. YEKUN MÜDDƏALAR</div>
+                        <p style="margin: 0;">5.1. Bu müqavilə ilə tənzimlənməyən məsələlər Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq həll edilir.<br>
+                        5.2. Müqavilə iki nüsxədə tərtib olunmuşdur.</p>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; margin-top: 18px; padding-top: 8px; border-top: 1px solid #CBD5E1; page-break-inside: avoid;">
+                        <div style="width: 48%; line-height: 1.4; font-size: 0.82rem;">
+                            <b>SPONSOR:</b><br>
+                            Ad, Soyad: <b>${escapeHtml(name || '')}</b><br>
+                            Əlaqə: <b>${escapeHtml(contact || '')}</b><br>
+                            İmza: <span style="border-bottom: 1px solid #111; display: inline-block; width: 100%; min-height: 16px; margin-top: 6px;"></span>
+                        </div>
+                        <div style="width: 48%; line-height: 1.4; font-size: 0.82rem;">
+                            <b>TƏŞKİLATÇI / BREND TƏSİSÇİSİ:</b><br>
+                            Ad, Soyad: <b>Günel Əbilova</b><br>
+                            Layihə: Gunel's Story<br>
+                            İmza: <span style="border-bottom: 1px solid #111; display: inline-block; width: 100%; min-height: 16px; margin-top: 6px;"></span>
+                        </div>
+                    </div>
+                </div>
+            `;
+            document.getElementById('contractModal').classList.add('active');
+        }
+
+        function downloadContractPDF() {
+            const el = document.getElementById('pdfPrintable');
+            const titleText = document.getElementById('contractSheetTitle').innerText || 'Muqavile';
+            const opt = {
+                margin:       [8, 10, 8, 10],
+                filename:     `${titleText}.pdf`,
+                image:        { type: 'jpeg', quality: 0.98 },
+                html2canvas:  { scale: 2, useCORS: true, letterRendering: true },
+                jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' },
+                pagebreak:    { mode: 'avoid-all' }
+            };
+            html2pdf().from(el).set(opt).save();
+        }
+
+        // 3. PORTFOLIO
+        function listenPortfolio() {
+            const container = document.getElementById('portfolioListContainer');
+            db.collection("portfolio").orderBy("createdAt", "desc").onSnapshot(snapshot => {
+                if (snapshot.empty) { container.innerHTML = `<p style="color: var(--text-muted);">Portfolio boşdur.</p>`; return; }
+                container.innerHTML = "";
+                snapshot.forEach(doc => {
+                    const data = doc.data(); const id = doc.id; const cardDomId = `port-${id}`;
+                    const title = data.title || "Kitab adı yoxdur"; const author = data.author || "Müəllif yoxdur"; const img = data.imageUrl || "";
+                    const dateStr = formatFullDateTime(data.createdAt);
+                    const isOpen = openCardsSet.has(cardDomId);
+
+                    const card = document.createElement('div');
+                    card.id = cardDomId; card.className = `lux-card ${isOpen ? 'open' : ''}`;
+                    card.innerHTML = `
+                        <div class="card-header-bar" onclick="toggleAccordionById('${cardDomId}')">
+                            <div class="card-header-left">
+                                ${img ? `<img src="${img}" style="width:40px; height:40px; border-radius:8px; object-fit:cover; border:1px solid #E2E8F0;">` : `<div style="width:40px; height:40px; border-radius:8px; background:var(--sun-amber-soft); display:flex; align-items:center; justify-content:center; font-size:0.6rem; color:var(--sun-amber); font-weight:700;">Kitab</div>`}
+                                <div>
+                                    <div class="card-title-text">${title}</div>
+                                    <div style="font-size:0.75rem; color:var(--sun-amber); font-weight:700; margin-top:2px;">${author}</div>
+                                </div>
+                            </div>
+                            <svg class="chevron-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </div>
+                        <div class="card-body-content">
+                            <div class="meta-grid">
+                                <div class="meta-item"><span class="meta-label">Yaradılma tarixi:</span><span class="meta-val">${dateStr}</span></div>
+                            </div>
+                            <div class="card-actions-row">
+                                <div style="display:flex; gap:6px;">
+                                    ${img ? `
+                                        <button type="button" class="contact-icon-btn btn-eye-icon" title="Şəkli tam ekran aç" onclick="event.stopPropagation(); openFullscreenImage('${img}', '${title}')">
+                                            <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+                                        </button>
+                                    ` : ''}
+                                </div>
+                                <div style="display:flex; gap:6px;">
+                                    <button type="button" class="action-chip chip-contract-create" onclick="event.stopPropagation(); openEditBookModal('${id}', '${title}', '${author}')">Redaktə</button>
+                                    <button type="button" class="action-chip chip-delete" onclick="event.stopPropagation(); deletePortfolioBook('${id}')">Sil</button>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+            });
+        }
+
+        function openAddBookModal() {
+            document.getElementById('bookModalTitle').innerText = "Yeni Kitab";
+            document.getElementById('bookDocId').value = "";
+            document.getElementById('bookNameInput').value = "";
+            document.getElementById('bookAuthorInput').value = "";
+            document.getElementById('bookModal').classList.add('active');
+        }
+
+        function openEditBookModal(id, title, author) {
+            document.getElementById('bookModalTitle').innerText = "Redaktə";
+            document.getElementById('bookDocId').value = id;
+            document.getElementById('bookNameInput').value = title;
+            document.getElementById('bookAuthorInput').value = author;
+            document.getElementById('bookModal').classList.add('active');
+        }
+
+        
+async function compressPortfolioImage(file) {
+    return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+
+        reader.onerror = () => reject(
+            new Error("Şəkil oxuna bilmədi.")
+        );
+
+        reader.onload = function(e) {
+            const img = new Image();
+
+            img.onerror = () => reject(
+                new Error("Şəkil açıla bilmədi.")
+            );
+
+            img.onload = function() {
+                try {
+                    const canvas = document.createElement('canvas');
+                    const ctx = canvas.getContext('2d');
+
+                    const maxSize = 1400;
+                    const ratio = Math.min(
+                        1,
+                        maxSize / Math.max(img.width, img.height)
+                    );
+
+                    canvas.width = Math.max(1, Math.round(img.width * ratio));
+                    canvas.height = Math.max(1, Math.round(img.height * ratio));
+
+                    let result;
+
+                    for (let i = 0; i < 20; i++) {
+                        ctx.fillStyle = "#FFFFFF";
+                        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                        ctx.drawImage(
+                            img, 0, 0,
+                            canvas.width, canvas.height
+                        );
+
+                        result = canvas.toDataURL('image/jpeg', 0.85);
+
+                        if (result.length < 700000) {
+                            resolve(result);
+                            return;
+                        }
+
+                        canvas.width = Math.max(1, Math.round(canvas.width * 0.8));
+                        canvas.height = Math.max(1, Math.round(canvas.height * 0.8));
+                    }
+
+                    reject(new Error("Şəkil kifayət qədər sıxılmadı."));
+
+                } catch (error) {
+                    reject(error);
+                }
+            };
+
+            img.src = e.target.result;
+        };
+
+        reader.readAsDataURL(file);
+    });
+}
+
+let portfolioSaving = false;
+
+async function savePortfolioBook() {
+    if (portfolioSaving) return;
+
+    const title = document.getElementById('bookNameInput').value.trim();
+    const author = document.getElementById('bookAuthorInput').value.trim();
+    const docId = document.getElementById('bookDocId').value;
+    const fileInput = document.getElementById('bookImageFile');
+    const file = fileInput.files[0];
+
+    if (!title) {
+        alert("Kitab adını daxil edin.");
+        return;
+    }
+
+    portfolioSaving = true;
+
+    try {
+        let imageUrl = null;
+
+        if (file) {
+            imageUrl = await compressPortfolioImage(file);
+        }
+
+        if (docId) {
+            const up = {
+                title,
+                author,
+                updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+            };
+
+            if (imageUrl) {
+                up.imageUrl = imageUrl;
+            }
+
+            await db.collection("portfolio").doc(docId).update(up);
+
+        } else {
+            await db.collection("portfolio").add({
+                title,
+                author,
+                imageUrl,
+                createdAt: firebase.firestore.FieldValue.serverTimestamp()
+            });
+        }
+
+        fileInput.value = "";
+        closeSheet('bookModal');
+
+        alert("Portfolio uğurla yadda saxlanıldı!");
+
+    } catch (error) {
+        console.error("Portfolio xətası:", error);
+        alert("Yadda saxlama xətası: " + error.message);
+
+    } finally {
+        portfolioSaving = false;
+    }
+}
+
+
+        function deletePortfolioBook(id) {
+            if (confirm("Bu kitabı silmək istəyirsiniz?")) {
+                db.collection("portfolio").doc(id).delete().catch(err => alert("Silmə xətası: " + err.message));
+            }
+        }
+
+        // 4. BİLDİRİŞ PANELİ
+        function listenNotifications() {
+            const container = document.getElementById('notificationsListContainer');
+            db.collection("notifications").orderBy("createdAt", "desc").onSnapshot(snapshot => {
+                if (snapshot.empty) { container.innerHTML = `<p style="color: var(--text-muted);">Bildiriş yoxdur.</p>`; return; }
+                container.innerHTML = "";
+                snapshot.forEach(doc => {
+                    const data = doc.data(); const id = doc.id; const cardDomId = `notif-${id}`;
+                    const title = data.title || "Başlıqsız"; const message = data.message || ""; const isActive = data.isActive || false;
+                    const dateStr = formatFullDateTime(data.createdAt);
+                    const isOpen = openCardsSet.has(cardDomId);
+
+                    const card = document.createElement('div');
+                    card.id = cardDomId; card.className = `lux-card ${isOpen ? 'open' : ''}`;
+                    card.innerHTML = `
+                        <div class="card-header-bar" onclick="toggleAccordionById('${cardDomId}')">
+                            <div class="card-header-left"><span class="card-title-text">${title}</span></div>
+                            <div class="card-header-right">
+                                <span class="status-pill ${isActive ? 'viewed' : 'waiting'}">${isActive ? 'Publish' : 'Stop'}</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                            </div>
+                        </div>
+                        <div class="card-body-content">
+                            <span class="meta-label">Məzmun:</span>
+                            <div class="notice-content-box">${message}</div>
+                            <div class="meta-item"><span class="meta-label">Tarix:</span><span class="meta-val">${dateStr}</span></div>
+                            <div class="card-actions-row">
+                                <button type="button" class="action-chip chip-status-toggle ${isActive ? 'checked' : ''}" onclick="event.stopPropagation(); toggleNotificationStatus('${id}', ${isActive}, '${cardDomId}')">${isActive ? 'Stop' : 'Publish'}</button>
+                                <div style="display:flex; gap:6px;">
+                                    <button type="button" class="action-chip chip-contract-create" onclick="event.stopPropagation(); openEditNoticeModal('${id}', '${escape(title)}', '${escape(message)}', ${isActive})">Edit</button>
+                                    <button type="button" class="action-chip chip-delete" onclick="event.stopPropagation(); deleteNotice('${id}')">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+            });
+        }
+
+        function toggleNotificationStatus(id, current, cardDomId) {
+            openCardsSet.add(cardDomId);
+            db.collection("notifications").doc(id).update({ isActive: !current });
+        }
+
+        function openNotificationModal() {
+            document.getElementById('noticeModalTitle').innerText = "Yeni Bildiriş";
+            document.getElementById('noticeDocId').value = "";
+            document.getElementById('noticeTitleInput').value = "";
+            document.getElementById('noticeMessageInput').value = "";
+            document.getElementById('noticePublishCheckbox').checked = true;
+            document.getElementById('noticeModal').classList.add('active');
+        }
+
+        function openEditNoticeModal(id, title, message, isActive) {
+            document.getElementById('noticeModalTitle').innerText = "Bildirişi Redaktə Et";
+            document.getElementById('noticeDocId').value = id;
+            document.getElementById('noticeTitleInput').value = unescape(title);
+            document.getElementById('noticeMessageInput').value = unescape(message);
+            document.getElementById('noticePublishCheckbox').checked = isActive;
+            document.getElementById('noticeModal').classList.add('active');
+        }
+
+        async function saveNoticeData() {
+            const title = document.getElementById('noticeTitleInput').value.trim();
+            const message = document.getElementById('noticeMessageInput').value.trim();
+            const isActive = document.getElementById('noticePublishCheckbox').checked;
+            const docId = document.getElementById('noticeDocId').value;
+            if (!title) { alert("Başlığı daxil edin."); return; }
+            if (docId) {
+                await db.collection("notifications").doc(docId).update({ title, message, isActive, updatedAt: firebase.firestore.FieldValue.serverTimestamp() });
+            } else {
+                await db.collection("notifications").add({ title, message, isActive, createdAt: firebase.firestore.FieldValue.serverTimestamp() });
+            }
+            closeSheet('noticeModal');
+        }
+
+        function deleteNotice(id) {
+            if (confirm("Bu bildirişi silmək istəyirsiniz?")) {
+                db.collection("notifications").doc(id).delete().catch(err => alert("Silmə xətası: " + err.message));
+            }
+        }
+
+        // QİYMƏT VƏ ENDİRİM SİSTEMİ
+        let currentPricingPackage = "printed";
+        const pricingState = {
+            printed: { basePrice: 80, salePrice: 64, isDiscountActive: false, campaignTitle: "Payız Fürsəti!" },
+            ebook: { basePrice: 25, salePrice: 20, isDiscountActive: false, campaignTitle: "Rəqəmsal Kampaniya!" }
+        };
+
+        function switchPricingPackage(pkgKey) {
+            currentPricingPackage = pkgKey;
+            document.getElementById('tabBtnPrinted').classList.toggle('active', pkgKey === 'printed');
+            document.getElementById('tabBtnEbook').classList.toggle('active', pkgKey === 'ebook');
+            document.getElementById('currentPkgLabel').innerText = pkgKey === 'printed' ? "Çap Olunmuş Kitabın Endirim Tənzimləmələri" : "E-Kitab (PDF) Endirim Tənzimləmələri";
+            
+            const data = pricingState[pkgKey];
+            document.getElementById('basePriceInput').value = data.basePrice;
+            document.getElementById('salePriceInput').value = data.salePrice;
+            document.getElementById('campaignNoteInput').value = data.campaignTitle;
+            document.getElementById('discountActiveCheckbox').checked = data.isDiscountActive;
+            updatePreviewStatus(data.isDiscountActive);
+            calculateDiscount();
+        }
+
+        function calculateDiscount() {
+            const base = parseFloat(document.getElementById('basePriceInput').value) || 0;
+            const sale = parseFloat(document.getElementById('salePriceInput').value) || 0;
+            const title = document.getElementById('campaignNoteInput').value.trim() || 'Xüsusi Təklif';
+            pricingState[currentPricingPackage] = { basePrice: base, salePrice: sale, campaignTitle: title, isDiscountActive: pricingState[currentPricingPackage].isDiscountActive };
+            
+            document.getElementById('previewOldPrice').innerText = `${base} AZN`;
+            document.getElementById('previewNewPrice').innerText = `${sale} AZN`;
+            document.getElementById('previewCampaignTitle').innerText = title;
+            const diff = base - sale;
+            if (base > 0 && diff > 0) {
+                const percent = Math.round((diff / base) * 100);
+                document.getElementById('previewDiscountBadge').innerText = `-${percent}%`;
+                document.getElementById('previewDiscountAmount').innerText = `Qənaət: ${diff} AZN`;
+            } else {
+                document.getElementById('previewDiscountBadge').innerText = '0%';
+                document.getElementById('previewDiscountAmount').innerText = 'Endirim yoxdur';
+            }
+        }
+
+        function updatePreviewStatus(isActive) {
+            pricingState[currentPricingPackage].isDiscountActive = isActive;
+            const badge = document.getElementById('discountStatusBadge');
+            const dot = document.getElementById('discountStatusDot');
+            const text = document.getElementById('discountStatusText');
+            const mainPill = document.getElementById('mainPricingStatusPill');
+
+            if (isActive) {
+                badge.style.background = 'var(--success-bg)'; badge.style.color = 'var(--success)';
+                dot.className = 'status-dot active'; text.innerText = 'Aktivdir';
+                mainPill.className = 'status-pill viewed'; mainPill.innerText = '✓ Aktiv';
+            } else {
+                badge.style.background = '#FEF3C7'; badge.style.color = '#B45309';
+                dot.className = 'status-dot inactive'; text.innerText = 'Deaktiv';
+                mainPill.className = 'status-pill waiting'; mainPill.innerText = '• Deaktiv';
+            }
+        }
+
+        function listenPricingSettings() {
+            db.collection("adminConfig").doc("pricing").onSnapshot(doc => {
+                if (doc.exists) {
+                    const data = doc.data();
+                    pricingState.printed = { basePrice: data.printedBasePrice ?? 80, salePrice: data.printedSalePrice ?? 64, isDiscountActive: data.printedIsActive || false, campaignTitle: data.printedCampaignTitle || 'Payız Fürsəti!' };
+                    pricingState.ebook = { basePrice: data.ebookBasePrice ?? 25, salePrice: data.ebookSalePrice ?? 20, isDiscountActive: data.ebookIsActive || false, campaignTitle: data.ebookCampaignTitle || 'Rəqəmsal Kampaniya!' };
+                    switchPricingPackage(currentPricingPackage);
+                }
+            });
+        }
+
+        async function saveCurrentPackagePricing() {
+            const btn = document.getElementById('saveDiscountBtn');
+            btn.disabled = true; btn.innerText = 'Yadda saxlanılır...';
+            const base = parseFloat(document.getElementById('basePriceInput').value) || 0;
+            const sale = parseFloat(document.getElementById('salePriceInput').value) || 0;
+            const title = document.getElementById('campaignNoteInput').value.trim();
+            const isActive = document.getElementById('discountActiveCheckbox').checked;
+            const diff = base > sale ? base - sale : 0;
+            const percent = (base > 0 && diff > 0) ? Math.round((diff / base) * 100) : 0;
+
+            const payload = { updatedAt: firebase.firestore.FieldValue.serverTimestamp() };
+            if (currentPricingPackage === 'printed') {
+                payload.printedBasePrice = base; payload.printedSalePrice = sale; payload.printedDiscountPercent = percent;
+                payload.printedCampaignTitle = title; payload.printedIsActive = isActive;
+            } else {
+                payload.ebookBasePrice = base; payload.ebookSalePrice = sale; payload.ebookDiscountPercent = percent;
+                payload.ebookCampaignTitle = title; payload.ebookIsActive = isActive;
+            }
+            try {
+                await db.collection("adminConfig").doc("pricing").set(payload, { merge: true });
+                alert("✅ Qiymət tənzimləmələri uğurla yeniləndi!");
+            } catch(e) { alert("Xəta: " + e.message); }
+            finally { btn.disabled = false; btn.innerText = 'Yadda Saxla'; }
+        }
+
+        // 5. E-KİTAB KODLARI
+        function listenCodes() {
+            const container = document.getElementById('codesListContainer');
+            db.collection("codes").orderBy("createdAt", "desc").onSnapshot(snapshot => {
+                if (snapshot.empty) { container.innerHTML = `<p style="color: var(--text-muted);">Kod tapılmadı.</p>`; return; }
+                container.innerHTML = "";
+                snapshot.forEach(doc => {
+                    const data = doc.data(); const code = doc.id; const cardDomId = `code-${code}`;
+                    const used = data.used || false; const link = data.downloadUrl || data.link || "#";
+                    const dateStr = formatFullDateTime(data.createdAt);
+                    const isOpen = openCardsSet.has(cardDomId);
+
+                    const card = document.createElement('div');
+                    card.id = cardDomId; card.className = `lux-card ${isOpen ? 'open' : ''}`;
+                    card.innerHTML = `
+                        <div class="card-header-bar" onclick="toggleAccordionById('${cardDomId}')">
+                            <div class="card-header-left"><span class="ticket-tag" style="font-size:0.86rem;">${code}</span></div>
+                            <div class="card-header-right">
+                                <span class="status-pill ${used ? 'waiting' : 'viewed'}">${used ? 'İstifadə olunub' : 'Gözləyir'}</span>
+                                <svg class="chevron-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                            </div>
+                        </div>
+                        <div class="card-body-content ebook-card-body">
+                            <div>
+                                <span class="ebook-meta-label">DRİVE LİNKİ:</span>
+                                <div><a href="${link}" target="_blank" class="ebook-link-text">${link}</a></div>
+                            </div>
+                            <div>
+                                <span class="ebook-meta-label">TARİX:</span>
+                                <div style="font-size:0.85rem; font-weight:700; color:var(--text-main); margin-top:2px;">${dateStr}</div>
+                            </div>
+                            <button type="button" class="btn-delete-full" onclick="event.stopPropagation(); deleteCode('${code}')">Kodu Sil</button>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                });
+            });
+        }
+
+        function openCodeModal() { generateCodeRandom(); document.getElementById('codeModal').classList.add('active'); }
+        function generateCodeRandom() {
+            const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+            let code = "GNL-";
+            for (let i = 0; i < 4; i++) code += chars.charAt(Math.floor(Math.random() * chars.length));
+            document.getElementById('newBookCode').value = code;
+        }
+        async function saveNewEbookCode() {
+            const code = document.getElementById('newBookCode').value.trim().toUpperCase();
+            const link = document.getElementById('newDriveLink').value.trim();
+            if (!code || !link) { alert("Kodu və linki daxil edin."); return; }
+            await db.collection("codes").doc(code).set({ downloadUrl: link, used: false, createdAt: firebase.firestore.FieldValue.serverTimestamp() });
+            closeSheet('codeModal');
+        }
+        function deleteCode(id) {
+            if (confirm(`"${id}" kodunu silmək istəyirsiniz?`)) {
+                db.collection("codes").doc(id).delete().catch(err => alert("Silmə xətası: " + err.message));
+            }
+        }
+
+        function escapeHtml(value) {
+            return String(value)
+                .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;").replace(/"/g, "&quot;")
+                .replace(/'/g, "&#039;");
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (localStorage.getItem("adminThemeMode") === "dark") {
+                document.body.classList.add("dark-mode");
+                document.getElementById("moonIcon").style.display = "none";
+                document.getElementById("sunIcon").style.display = "block";
+            }
+            if (localStorage.getItem("adminLoggedIn") === "true") {
+                initAdminSession(localStorage.getItem("adminDisplayName") || "Günel");
+            }
+        });
+    </script>
 </body>
 
 </html>
